@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Impresos EE. UU. · DSL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+  :root { --marfil:#FDF8F6; --papel:#FFFFFF; --arena:#ECD9D2; --tinta:#2C2224; --suave:#5C4E50; --cobre:#84503F;
+          --oro:linear-gradient(105deg,#D9A07C 0%,#F3C7A8 22%,#FBE2CC 38%,#E9B290 58%,#D7986F 80%,#EDBE9C 100%); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--marfil); color: var(--tinta); font: 16px/1.6 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  img { max-width: 100%; display: block; }
+  .ancho { max-width: 1200px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header { padding-block: 40px 28px; background: linear-gradient(180deg, #F8EAE5, var(--marfil)); border-bottom: 1px solid var(--arena); }
+  .sobre { margin: 0; color: var(--cobre); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12.5px; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(36px, 6vw, 60px); line-height: 1; margin: 10px 0 12px; text-wrap: balance; }
+  h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(28px, 4vw, 40px); line-height: 1.05; margin: 0 0 6px; }
+  .lead { font-size: 18px; color: var(--suave); max-width: 64ch; margin: 0; }
+  section { padding-block: 44px 8px; }
+  .nota { color: var(--suave); font-size: 15px; margin: 0 0 18px; max-width: 70ch; }
+  .fila { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  figure { margin: 0; min-width: 0; }
+  figure img { width: 100%; height: auto; background: #fff; box-shadow: 0 18px 40px -20px rgba(44,34,36,.45); cursor: zoom-in; }
+  figcaption { margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--suave); }
+  .descargas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 800; color: var(--tinta); text-decoration: none; padding: 10px 18px; border: 1px solid #D7986F; background: var(--oro); }
+  .btn.sec { background: #fff; font-weight: 700; border-color: #DFA392; }
+  .btn small { font-weight: 600; color: var(--suave); }
+  .imprenta { background: var(--papel); border: 1px solid var(--arena); padding: 20px 22px; }
+  .imprenta ul { margin: 6px 0 0; padding-left: 20px; }
+  .imprenta li { margin-bottom: 8px; }
+  .lupa { position: fixed; inset: 0; background: rgba(30,22,24,.88); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 10; cursor: zoom-out; }
+  .lupa.on { display: flex; }
+  .lupa img { max-width: 100%; max-height: 100%; }
+  footer { padding-block: 36px 48px; font-size: 13.5px; color: var(--suave); }
+  @media (max-width: 700px) { .fila { grid-template-columns: 1fr; } section { padding-block: 34px 6px; } }
+</style>
+</head>
+<body>
+<header><div class="ancho">
+  <p class="sobre">DSL International Orchids · Estados Unidos</p>
+  <h1>Tarjeta y tríptico para imprimir</h1>
+  <p class="lead">Versión solo para Estados Unidos, en inglés, con el WhatsApp de EE. UU. y los nombres oficiales de la finca. Los PDF ya vienen listos para la imprenta.</p>
+</div></header>
+
+<main class="ancho">
+  <section>
+    <h2>Tarjeta de presentación</h2>
+    <p class="nota">Tamaño estándar de EE. UU.: 3.5 × 2 pulgadas. El código QR abre dslorchids.com. Toque una imagen para verla grande.</p>
+    <div class="fila">
+      <figure><img src="img/tarjeta-eeuu-frente.jpg" alt="Frente de la tarjeta con el logo de DSL International Orchids" loading="lazy"><figcaption>Frente</figcaption></figure>
+      <figure><img src="img/tarjeta-eeuu-reverso.jpg" alt="Reverso de la tarjeta con los datos de Daniel Mejía" loading="lazy"><figcaption>Reverso</figcaption></figure>
+    </div>
+    <div class="descargas">
+      <a class="btn" href="pdf/tarjeta-eeuu.pdf" download>Descargar PDF de la tarjeta <small>12 MB</small></a>
+      <a class="btn sec" href="pdf/tarjeta-eeuu-marcas.pdf" download>Con marcas de corte <small>para imprenta tradicional</small></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tríptico</h2>
+    <p class="nota">Tamaño carta (11 × 8.5 pulgadas), doblado en tres. Arriba, la cara de afuera (solapa, contacto y portada); abajo, la de adentro.</p>
+    <figure><img src="img/triptico-eeuu-exterior.jpg" alt="Cara exterior del tríptico" loading="lazy"><figcaption>Cara exterior · el QR abre el WhatsApp de EE. UU.</figcaption></figure>
+    <div style="height:24px"></div>
+    <figure><img src="img/triptico-eeuu-interior.jpg" alt="Cara interior del tríptico" loading="lazy"><figcaption>Cara interior · el QR abre dslorchids.com</figcaption></figure>
+    <div class="descargas">
+      <a class="btn" href="pdf/triptico-eeuu.pdf" download>Descargar PDF del tríptico <small>28 MB</small></a>
+      <a class="btn sec" href="pdf/triptico-eeuu-marcas.pdf" download>Con marcas de corte y pliegue <small>para imprenta tradicional</small></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Para la imprenta</h2>
+    <div class="imprenta">
+      <ul>
+        <li><b>Imprentas en línea</b> (Vistaprint, MOO u otras): suba el PDF normal. Ya trae el margen de corte de 0.125 pulgadas.</li>
+        <li><b>Imprenta tradicional:</b> entregue el PDF "con marcas".</li>
+        <li><b>Pida una prueba de color</b> antes del tiraje completo, porque el oro rosa puede salir más apagado en papel que en pantalla.</li>
+        <li><b>Tarjeta:</b> cartulina de 16 pt con laminado mate suave al tacto (soft-touch). Si el presupuesto alcanza, el logo en <b>foil oro rosa</b> se ve mucho más elegante.</li>
+        <li><b>Tríptico:</b> papel de 100 lb, mate o satinado (silk).</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ancho">DSL International Orchids · Las fotos del tríptico son imágenes de referencia de nuestras variedades.</footer>
+
+<div class="lupa" id="lupa"><img alt=""></div>
+<script>
+  var lupa = document.getElementById('lupa'), li = lupa.querySelector('img');
+  document.querySelectorAll('figure img').forEach(function (im) {
+    im.addEventListener('click', function () { li.src = im.src; li.alt = im.alt; lupa.classList.add('on'); });
+  });
+  lupa.addEventListener('click', function () { lupa.classList.remove('on'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lupa.classList.remove('on'); });
+</script>
+</body>
+</html>
