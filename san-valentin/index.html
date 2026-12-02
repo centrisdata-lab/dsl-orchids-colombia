@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>San Valentín 2027 · DSL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --marfil:#FDF8F6; --papel:#FFFFFF; --arena:#ECD9D2; --lila:#F1D6D0; --rosa-tenue:#F8EAE5;
+  --tinta:#2C2224; --suave:#5C4E50; --rosa:#9E4E5B; --cobre:#84503F;
+  --oro:linear-gradient(105deg,#D9A07C 0%,#F3C7A8 22%,#FBE2CC 38%,#E9B290 58%,#D7986F 80%,#EDBE9C 100%);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--marfil);color:var(--tinta);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--rosa);text-underline-offset:3px}
+.ancho{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sobre{margin:0;color:var(--cobre);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1,h2,h3{text-wrap:balance}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(40px,7vw,76px);line-height:.98;margin:10px 0 14px}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(30px,4.4vw,46px);line-height:1.05;margin:0 0 10px}
+h3{font-size:18px;margin:0 0 6px;line-height:1.3}
+p{margin:0 0 12px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--suave);max-width:68ch}
+section{padding-block:56px;border-top:1px solid var(--arena)}
+header{padding-block:44px 40px;background:linear-gradient(180deg,var(--rosa-tenue),var(--marfil))}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:14px;font-weight:700;padding:7px 13px;background:var(--papel);border:1px solid var(--arena)}
+.chip.oro{background:var(--oro);border-color:#D7986F}
+.nota{font-size:14px;color:var(--suave)}
+.fuente{font-size:12.5px;color:var(--suave);margin-top:6px}
+.fuente a{color:var(--suave)}
+.resumen{display:grid;gap:12px;margin:22px 0 0;padding:0;list-style:none;counter-reset:r}
+.resumen li{position:relative;padding:14px 16px 14px 54px;background:var(--papel);border:1px solid var(--arena);counter-increment:r}
+.resumen li::before{content:counter(r);position:absolute;left:14px;top:13px;width:28px;height:28px;display:grid;place-items:center;background:var(--oro);font-weight:800;font-size:14px}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
+.cifra{background:var(--papel);border:1px solid var(--arena);padding:18px}
+.cifra b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;line-height:1;font-weight:600;color:var(--tinta)}
+.cifra span{display:block;margin-top:8px;font-size:15px;color:var(--suave)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.caja{background:var(--papel);border:1px solid var(--arena);padding:20px;min-width:0}
+.caja ul{margin:8px 0 0;padding-left:20px}
+.caja li{margin-bottom:6px}
+.destaca{background:var(--lila);border:1px solid #E5C2BA;padding:18px 20px;margin-top:18px}
+.regalos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.regalo{background:var(--papel);border:1px solid var(--arena);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-width:0}
+.regalo .foto{position:relative;background:#f3ebe7}
+.regalo .foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:2/3}
+.etq{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);font-size:11.5px;font-weight:700;padding:4px 8px;color:var(--suave)}
+.regalo .txt{padding:18px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.regalo .nombre{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;line-height:1.05}
+.regalo .en{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cobre)}
+.precio{display:inline-block;align-self:flex-start;background:var(--oro);font-weight:800;padding:5px 10px;font-size:15px}
+.regalo dl{margin:0;font-size:14px}
+.regalo dt{font-weight:700;margin-top:6px}
+.regalo dd{margin:0;color:var(--suave)}
+.reales{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.reales img{width:52px;height:64px;object-fit:contain;background:#fff;border:1px solid var(--arena)}
+.reales small{font-size:11.5px;color:var(--suave);align-self:center}
+.tabla{overflow-x:auto;border:1px solid var(--arena);background:var(--papel);margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--arena);vertical-align:top}
+thead th{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave);background:var(--rosa-tenue)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hito td{background:#FCF1EC;font-weight:700}
+.fotos2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.fotos2 figure{margin:0;position:relative}
+.fotos2 img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fotos2 figcaption{font-size:13px;color:var(--suave);margin-top:6px}
+.check{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.check li{background:var(--papel);border:1px solid var(--arena);padding:12px 14px 12px 44px;position:relative}
+.check li::before{content:"";position:absolute;left:14px;top:15px;width:16px;height:16px;border:2px solid #C98F74}
+.fuentes{columns:2 320px;column-gap:28px;font-size:13.5px;padding-left:18px}
+.fuentes li{break-inside:avoid;margin-bottom:8px}
+footer{padding-block:28px 40px;border-top:1px solid var(--arena);font-size:13px;color:var(--suave)}
+@media (max-width:900px){.regalos{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .dos,.fotos2{grid-template-columns:1fr}
+  .regalo{grid-template-columns:1fr}
+  .regalo .foto img{aspect-ratio:4/5}
+  section{padding-block:40px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="ancho">
+  <p class="sobre">DSL International Orchids · Propuesta interna</p>
+  <h1>San Valentín 2027<br>Estados Unidos y Puerto Rico</h1>
+  <p class="lead">Qué le conviene a DSL, qué regalos vender, a qué precio frente a la competencia, cuándo pedir a la finca y cuánto invertir en Meta. Cada cifra lleva su fuente al pie.</p>
+  <div class="chips">
+    <span class="chip oro">Domingo 14 de febrero de 2027</span>
+    <span class="chip">Entregas: viernes 12 y sábado 13</span>
+    <span class="chip">Corte de preventa al por mayor: 15 de enero</span>
+    <span class="chip">Preparado el 1 de diciembre de 2026</span>
+  </div>
+</div></header>
+
+<main>
+<section><div class="ancho">
+  <p class="sobre">En resumen</p>
+  <h2>Cinco ideas para decidir</h2>
+  <ol class="resumen">
+    <li><b>El negocio fuerte es la preventa a floristerías, restaurantes y hoteles.</b> Ellos deciden en enero y reciben la flor del 8 al 9 de febrero. Es el frente con más volumen y menos riesgo.</li>
+    <li><b>La línea de regalos al público es la novedad.</b> Seis regalos de orquídea con entrega en Miami-Dade, Broward y Palm Beach el viernes 12 y el sábado 13, de USD 39 a 149.</li>
+    <li><b>Nuestra ventaja: la orquídea no sube de precio.</b> En San Valentín 2026 las floristerías subieron las rosas entre 19 % y 31 %. Podemos decir "precio de siempre" y "dura más de 2 semanas".</li>
+    <li><b>El calendario manda.</b> El 14 de febrero cae domingo y coincide con el Super Bowl, y el Año Nuevo Lunar (6 de febrero) aprieta los vuelos desde Asia. Hay que reservar carga en la primera semana de enero.</li>
+    <li><b>Puerto Rico, primero como prueba al por mayor.</b> Hay entrega al día siguiente desde Miami, pero antes del primer envío hay que confirmar por escrito los requisitos de Agricultura de Puerto Rico.</li>
+  </ol>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">El mercado</p>
+  <h2>San Valentín en cifras</h2>
+  <div class="cifras">
+    <div class="cifra"><b>USD 29.100 M</b><span>gasto previsto en San Valentín 2026 en EE. UU., récord. El 55 % de los consumidores lo celebra.</span><p class="fuente"><a href="https://nrf.com/media-center/press-releases/valentine-s-day-spending-expected-to-reach-new-records" target="_blank" rel="noopener">NRF, enero 2026</a></p></div>
+    <div class="cifra"><b>41 %</b><span>compra flores: USD 3.100 millones en total.</span><p class="fuente"><a href="https://nrf.com/media-center/press-releases/valentine-s-day-spending-expected-to-reach-new-records" target="_blank" rel="noopener">NRF, enero 2026</a></p></div>
+    <div class="cifra"><b>21 % y 33 %</b><span>le regala a compañeros de trabajo y a amigos. No es solo la pareja: hay espacio para regalos de oficina.</span><p class="fuente"><a href="https://nrf.com/media-center/press-releases/valentine-s-day-spending-expected-to-reach-new-records" target="_blank" rel="noopener">NRF, enero 2026</a></p></div>
+    <div class="cifra"><b>≈ 50 %</b><span>del gasto en flores, dulces y tarjetas se hace del 11 al 14 de febrero. El público compra tarde.</span><p class="fuente"><a href="https://fortune.com/2024/02/14/when-to-buy-valentines-day-gift-flowers-procrastination/" target="_blank" rel="noopener">Fortune con datos de Numerator, 2024</a></p></div>
+    <div class="cifra"><b>≈ 90 %</b><span>de las flores de San Valentín de EE. UU. entra por Miami: unos 990 millones de tallos en 2026.</span><p class="fuente"><a href="https://www.wlrn.org/business/2026-02-09/valentine-flower-imports-increase-at-miami-airport-despite-tariffs-and-higher-costs-officials-say" target="_blank" rel="noopener">WLRN / AP, febrero 2026</a></p></div>
+    <div class="cifra"><b>Semana récord</b><span>para la palabra "orchids" en Google: del 8 al 14 de febrero de 2026, el máximo en 5 años, por encima del Día de la Madre.</span><p class="fuente"><a href="https://trends.google.com/trends/explore?date=2021-12-01%202026-11-30&geo=US&q=orchids" target="_blank" rel="noopener">Google Trends, EE. UU.</a></p></div>
+    <div class="cifra"><b>52 %</b><span>planea salir a cenar. Restaurantes y hoteles decoran mesas todo el fin de semana.</span><p class="fuente"><a href="https://finviz.com/news/288253/opentable-research-gen-z-ushers-in-new-era-for-valentines-day-centered-on-broader-celebrations-of-love" target="_blank" rel="noopener">OpenTable, enero 2026</a></p></div>
+    <div class="cifra"><b>USD 52</b><span>es el gasto promedio previsto en flores por comprador.</span><p class="fuente"><a href="https://spiegel.medill.northwestern.edu/valentines-day-consumer-behavior/" target="_blank" rel="noopener">Northwestern Medill con datos de NRF</a></p></div>
+  </div>
+  <p class="nota" style="margin-top:14px">Las cifras de la NRF son lo que la gente dijo que iba a gastar (encuesta de enero de 2026 a 7.791 adultos), no ventas reales. No existe un dato público de cuántas de esas flores son orquídeas.</p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Lo que nos conviene</p>
+  <h2>Dos frentes, un mismo producto</h2>
+  <div class="dos">
+    <div class="caja">
+      <h3>1 · Al por mayor (nuestro negocio de hoy)</h3>
+      <ul>
+        <li>Preventa para floristerías con <b>precio asegurado hasta el 15 de enero</b> y corte final el 22.</li>
+        <li>Paquete <b>"fin de semana de San Valentín"</b> para restaurantes y hoteles: flores sueltas para mesas y Dendrobium en florero para viernes, sábado y domingo.</li>
+        <li>Pedidos de eventos: pedidas de mano y cenas privadas.</li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>2 · Regalos al público (línea nueva)</h3>
+      <ul>
+        <li>Seis regalos con nuestras variedades, caja de presentación DSL y tarjeta.</li>
+        <li>Entrega local el <b>viernes 12</b> (oficinas) y el <b>sábado 13</b> (hogares). El domingo solo bajo pedido y con recargo.</li>
+        <li>Pedido por WhatsApp o por la web, con <b>corte el miércoles 10</b>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="destaca">
+    <b>Argumento de venta:</b> la rosa domina San Valentín y sube de precio esa semana. En 2026, la docena de rosas de 1-800-Flowers pasó de USD 74,99 a 89,99 (+20 %) y en Trias Flowers, en Miami, de USD 80 a 95 (+19 %). La orquídea se diferencia: es exótica, el Dendrobium dura más de 2 semanas en florero con el cuidado correcto (guía de Floralife) y, si mantenemos el precio, la podemos anunciar sin recargo de San Valentín.
+    <p class="fuente" style="margin:8px 0 0">Copias del 10 y el 11 de febrero de 2026 en Wayback Machine, comparadas con los precios del 1 de diciembre de 2026. Capturas en la carpeta de fuentes.</p>
+  </div>
+  <p class="nota" style="margin-top:14px">En la Biblioteca de anuncios de Meta no apareció ningún anuncio de San Valentín con orquídeas en EE. UU. (consulta del 1 de diciembre). Mayoristas y floristerías ya están anunciando preventa de rosas desde noviembre. Es una señal de poca competencia con orquídeas, no una medición.</p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Regalos al público</p>
+  <h2>Cómo quedarían nuestros regalos</h2>
+  <p class="lead">Imágenes de propuesta hechas con IA a partir de las fotos reales de nuestras variedades. Debajo de cada una va la foto real de la flor que se usaría. Los precios son <b>sugerencias frente a la competencia</b>: hay que revisarlos contra el costo real puesto en Doral antes de publicarlos.</p>
+
+  <div class="regalos">
+    <article class="regalo">
+      <div class="foto"><img src="img/sv1-caja-vela.jpg" alt="Caja de presentación marfil con orquídeas fucsia, vela y lazo oro rosa" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">The Signature Box</span>
+        <span class="nombre">Caja DSL con orquídeas y vela</span>
+        <span class="precio">USD 89–99 · Signature 139–149</span>
+        <dl>
+          <dt>Incluye</dt><dd>Esencial: 10 a 12 tallos de Dendrobium o Mokara y una vela pequeña. Signature: 20 tallos mezclados, vela de 8 oz y tarjeta.</dd>
+          <dt>Competencia</dt><dd>UrbanStems vende paquetes de San Valentín de USD 155 a 225; la caja de flores de South Florals (Miami) cuesta USD 229,99; las velas de complemento cuestan de USD 39 a 89.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-red-sonia.jpg" alt="Red Sonia, foto real"><img src="img/real-calypso-pink.jpg" alt="Calypso Pink, foto real"><small>Red Sonia · Calypso Pink</small></div>
+      </div>
+    </article>
+
+    <article class="regalo">
+      <div class="foto"><img src="img/sv2-ramo.jpg" alt="Ramo de orquídeas rojas y vino envuelto en papel marfil" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">Red Romance Bouquet</span>
+        <span class="nombre">Ramo en rojo, vino y fucsia</span>
+        <span class="precio">10 tallos USD 59–65 · 20 tallos 85–95</span>
+        <dl>
+          <dt>Incluye</dt><dd>Red Wine, Ruby Red y Red Sonia envueltos con la marca. Florero opcional, +USD 15.</dd>
+          <dt>Competencia</dt><dd>1-800-Flowers vende 10 tallos de orquídea en USD 64,99 y 20 en USD 84,99. ProFlowers, de USD 60 a 90.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-red-wine.jpg" alt="Red Wine, foto real"><img src="img/real-ruby-red-2.jpg" alt="Ruby Red, foto real"><img src="img/real-red-sonia.jpg" alt="Red Sonia, foto real"><small>Red Wine · Ruby Red · Red Sonia</small></div>
+      </div>
+    </article>
+
+    <article class="regalo">
+      <div class="foto"><img src="img/sv3-tallo-unico.jpg" alt="Una vara de orquídea fucsia en caja larga marfil" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">One Orchid</span>
+        <span class="nombre">Una orquídea en lugar de una docena de rosas</span>
+        <span class="precio">USD 39–49</span>
+        <dl>
+          <dt>Incluye</dt><dd>Una vara de Dendrobium o Mokara en caja larga con papel de seda y tarjeta.</dd>
+          <dt>Competencia</dt><dd>La docena de rosas costó en promedio USD 93,07 en San Valentín 2026 (FinanceBuzz). Por la mitad del precio, el mensaje es creíble y sirve para amigos, maestros y compañeros.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-red-sonia.jpg" alt="Red Sonia, foto real"><small>Red Sonia</small></div>
+      </div>
+    </article>
+
+    <article class="regalo">
+      <div class="foto"><img src="img/sv4-cena-en-casa.jpg" alt="Caja transparente con flores sueltas de orquídea junto a una mesa para dos" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">Dinner at Home Kit</span>
+        <span class="nombre">Flores sueltas para una cena en casa</span>
+        <span class="precio">50 flores USD 39–45 · 100 flores 69–79</span>
+        <dl>
+          <dt>Incluye</dt><dd>Caja transparente de flores sueltas para decorar la mesa, la cama o la bañera.</dd>
+          <dt>Competencia</dt><dd>FiftyFlowers vende 100 flores sueltas en USD 124,99 y apunta a eventos. No encontramos este formato pensado para el público.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-dendrobium-sonia-loose-blooms.jpg" alt="Flores sueltas de Dendrobium, foto real"><small>Flores sueltas de Dendrobium</small></div>
+      </div>
+    </article>
+
+    <article class="regalo">
+      <div class="foto"><img src="img/sv5-lei.jpg" alt="Lei de orquídeas fucsia en caja transparente con lazo" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">Orchid Lei</span>
+        <span class="nombre">Lei o corsage de orquídea</span>
+        <span class="precio">Lei USD 19–24 · doble 45–55 · corsage 35–45</span>
+        <dl>
+          <dt>Incluye</dt><dd>Lei en caja de regalo, o corsage de muñeca para cenas y bailes de "Amor y Amistad".</dd>
+          <dt>Competencia</dt><dd>Hawaii Flower Lei cobra de USD 16 a 25 por el sencillo y de 59 a 75 por el doble, más FedEx desde Hawái. El corsage de South Florals cuesta USD 49,95.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-leis-sg-glx.jpg" alt="Leis SG Galaxy, foto real"><small>Leis SG Galaxy</small></div>
+      </div>
+    </article>
+
+    <article class="regalo">
+      <div class="foto"><img src="img/sv6-empresa.jpg" alt="Floreros pequeños con una vara de orquídea rosada o blanca en un escritorio de oficina" loading="lazy"><span class="etq">Propuesta · imagen de referencia</span></div>
+      <div class="txt">
+        <span class="en">Office Love</span>
+        <span class="nombre">Regalo para empresas y oficinas</span>
+        <span class="precio">USD 55–75 · florero de escritorio 25–35</span>
+        <dl>
+          <dt>Incluye</dt><dd>10 tallos con florero y tarjeta, o un tallo en florero pequeño. Descuento del 10 % desde 10 unidades y del 15 % desde 25.</dd>
+          <dt>Competencia</dt><dd>1-800-Flowers cobra USD 79,99 por 10 tallos con florero. Las plantas de orquídea en Miami cuestan de USD 100 a 170.</dd>
+        </dl>
+        <div class="reales"><img src="img/real-lovely-pink.jpg" alt="Lovely Pink, foto real"><img src="img/real-big-white.jpg" alt="Big White 5N, foto real"><small>Lovely Pink · Big White 5N</small></div>
+      </div>
+    </article>
+  </div>
+  <p class="fuente" style="margin-top:14px">Precios de la competencia consultados el 1 de diciembre de 2026 en sus páginas, o en copias de Wayback Machine de febrero de 2026. La tabla completa y las capturas están en la investigación.</p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Al por mayor</p>
+  <h2>Preventa para floristerías, restaurantes y hoteles</h2>
+  <div class="fotos2">
+    <figure><img src="img/sv8-floristeria.jpg" alt="Caja de cartón con varas de Dendrobium llegando a una floristería" loading="lazy"><figcaption>Propuesta · la preventa llega a la floristería</figcaption></figure>
+    <figure><img src="img/sv7-restaurante.jpg" alt="Mesa de restaurante para dos con Mokara vino y Dendrobium" loading="lazy"><figcaption>Propuesta · mesa de restaurante para la cena de San Valentín</figcaption></figure>
+  </div>
+  <div class="tabla"><table>
+    <thead><tr><th>Producto</th><th>Precio sugerido de preventa</th><th>Competencia en línea (con envío incluido o aparte)</th></tr></thead>
+    <tbody>
+      <tr><td>Dendrobium natural</td><td class="num">USD 3,25–3,75 por tallo</td><td>USD 3,84 (Blooms By The Box, 70 tallos) a 8,25 (FiftyFlowers, 20 tallos); lo normal es USD 5–6</td></tr>
+      <tr><td>Dendrobium teñido</td><td class="num">+USD 0,50 por tallo</td><td>Entre 8 % y 14 % más que el natural (Blooms By The Box, Flower Explosion)</td></tr>
+      <tr><td>Mokara</td><td class="num">USD 3,75–4,25 por tallo</td><td>USD 4,65–5,25 (FiftyFlowers)</td></tr>
+      <tr><td>Oncidium</td><td class="num">USD 3,50–4,00 por tallo</td><td>USD 4,12–4,75 (FiftyFlowers)</td></tr>
+      <tr><td>Vanda</td><td class="num">Según costo</td><td>Unos USD 55 por tallo (FiftyFlowers, paquete de 6)</td></tr>
+      <tr><td>Flores sueltas</td><td class="num">Según costo</td><td>USD 0,42–1,25 por flor (FiftyFlowers)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="dos">
+    <div class="caja">
+      <h3>Cómo funciona la preventa</h3>
+      <ul>
+        <li><b>Precio asegurado hasta el 15 de enero.</b> Después sube entre 15 % y 20 %, como hacen los mayoristas que publican su preventa (Botanica Wholesale cerró su mejor precio el 21 de enero de 2026).</li>
+        <li><b>Corte final el 22 de enero.</b> Ese día confirmamos las cantidades a la finca.</li>
+        <li><b>Entrega el lunes 8 o el martes 9 de febrero.</b> Las floristerías arman unos 5 días antes del día de entrega.</li>
+        <li>Pedido mínimo y forma de pago: los define Daniel.</li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>Restaurantes y hoteles</h3>
+      <ul>
+        <li>Paquete de <b>tres noches</b> (viernes, sábado y domingo), porque el 14 es domingo.</li>
+        <li>Flores sueltas para mesa, varas cortas para florero bajo y Mokara para la barra.</li>
+        <li>Lista corta de cuentas en Miami-Dade, Broward y Palm Beach, con llamada directa. Según la Society of American Florists, alrededor del 20 % de los clientes deja el 80 % de la venta de San Valentín.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fuente">Precios al por mayor: páginas de FiftyFlowers, Blooms By The Box, Flower Explosion y GlobalRose, consultadas el 1 de diciembre de 2026. <a href="https://botanicawf.com/valentines-2026-cut-off-best-pricing-jan-21st/" target="_blank" rel="noopener">Botanica Wholesale</a>. <a href="https://safnow.org/2019/01/18/5-tactics-elicit-valentines-day-orders/" target="_blank" rel="noopener">SAF, tácticas de preventa</a>. <a href="https://floristsreview.com/?p=888132" target="_blank" rel="noopener">Florists' Review</a>. El precio sugerido queda por debajo de la competencia en línea porque DSL importa directo y entrega desde Doral, pero solo vale si el costo real lo permite.</p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Puerto Rico</p>
+  <h2>Amor y Amistad en la isla</h2>
+  <div class="dos">
+    <div class="caja">
+      <h3>Lo que encontramos</h3>
+      <ul>
+        <li>En Puerto Rico el 14 se celebra en pareja y también entre amigos. <a href="https://www.primerahora.com/opinion/norwill-fragoso/notas/san-valentin-en-pareja-y-con-los-amigos/" target="_blank" rel="noopener">Primera Hora</a></li>
+        <li>En febrero entran a la isla unos 2,7 millones de tallos, y Agricultura inspeccionó 273 cajas de plantas de orquídea que llegaron de Miami (dato de 2024). <a href="https://www.primerahora.com/noticias/puerto-rico/notas/el-complejo-proceso-al-que-someten-a-las-flores-que-llegan-a-la-isla/" target="_blank" rel="noopener">Primera Hora</a></li>
+        <li>Los floristas de la isla hacen sus preórdenes 2 o 3 semanas antes (dato de 2017). <a href="https://www.metro.pr/noticias/2017/02/13/listos-detallistas-ventas-san-valentin" target="_blank" rel="noopener">Metro PR</a></li>
+        <li>En 2026 el comercio esperaba un San Valentín moderado por la economía, así que el precio de entrada importa. <a href="https://www.metro.pr/noticias/2026/02/12/san-valentin-impulsa-ciertos-comercios-mientras-la-economia-limita-expectativas-de-ventas" target="_blank" rel="noopener">Metro PR, 2026</a></li>
+        <li>UPS garantiza la entrega al siguiente día hábil de EE. UU. a Puerto Rico. <a href="https://www.ups.com/assets/resources/webcontent/en_US/rate-service-guide-pr.pdf" target="_blank" rel="noopener">Guía de UPS</a></li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>Propuesta</h3>
+      <ul>
+        <li>Empezar <b>al por mayor</b>, con floristas de San Juan que reciban por carga o paquetería al día siguiente. La oferta: flor que dura más que la rosa.</li>
+        <li>Para el público, ofrecer en Puerto Rico solo leis y corsages por medio de floristas aliados. No entregar directo a hogares este año.</li>
+        <li>Mensajes en español, con el tema de <b>Amor y Amistad</b>.</li>
+        <li><b>Antes del primer envío:</b> confirmar con Cuarentena Vegetal de Puerto Rico (787-304-5350) si la flor cortada necesita certificado de inspección del estado de origen. Nada de hojas de palma en arreglos ni empaques: están prohibidas. <a href="https://nationalplantboard.org/uploads/1/3/6/7/136771235/puerto_rico_summary_of_plant_protection_regulation.pdf" target="_blank" rel="noopener">Resumen de las reglas de Puerto Rico</a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Calendario</p>
+  <h2>De diciembre al 15 de febrero</h2>
+  <p class="lead">Se cuenta hacia atrás desde el 14 de febrero. Las fechas con la finca y con el agente de carga hay que confirmarlas con ellos.</p>
+  <div class="tabla"><table>
+    <thead><tr><th>Fecha</th><th>Qué pasa</th><th>Frente</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1–12 dic</td><td>Abrir la cuenta publicitaria de Meta e instalar el píxel en la web. Conectar WhatsApp. Pedir a la finca precios y disponibilidad para enero y febrero.</td><td>Preparación</td></tr>
+      <tr><td class="num">Dic</td><td>Publicar Reels de la finca y de las variedades para formar audiencia. Armar la lista de floristerías, hoteles y restaurantes.</td><td>Redes</td></tr>
+      <tr><td class="num">14–18 dic</td><td>Definir precios de preventa con su escalón de pronto pago.</td><td>Al por mayor</td></tr>
+      <tr class="hito"><td class="num">4 ene</td><td>Arranca la preventa: anuncios y llamadas a floristerías, restaurantes y hoteles.</td><td>Al por mayor</td></tr>
+      <tr><td class="num">4–8 ene</td><td>Mandar el pronóstico de volumen al agente de carga y reservar espacio Bangkok–Miami para la semana del 1 de febrero.</td><td>Logística</td></tr>
+      <tr class="hito"><td class="num">15 ene</td><td>Corte del mejor precio de preventa.</td><td>Al por mayor</td></tr>
+      <tr><td class="num">18 ene</td><td>Lanzamiento de los regalos en redes y en la web.</td><td>Regalos</td></tr>
+      <tr class="hito"><td class="num">22 ene</td><td>Corte final de preventa. Confirmar cantidades y variedades a la finca.</td><td>Al por mayor</td></tr>
+      <tr><td class="num">25–31 ene</td><td>Anuncios de alcance al público en Miami-Dade, Broward y Palm Beach.</td><td>Regalos</td></tr>
+      <tr class="hito"><td class="num">1–3 feb</td><td>La flor sale de Bangkok, antes del Año Nuevo Lunar (6 de febrero).</td><td>Logística</td></tr>
+      <tr><td class="num">1–11 feb</td><td>Anuncios de pedido: "Order by Wed Feb 10 for Fri 12 / Sat 13 delivery".</td><td>Regalos</td></tr>
+      <tr><td class="num">3–5 feb</td><td>Llegada a Miami, inspección de USDA y CBP, y liberación. Dejar 1 a 2 días hábiles de margen.</td><td>Logística</td></tr>
+      <tr class="hito"><td class="num">8–9 feb</td><td>Entrega a floristerías, hoteles y restaurantes.</td><td>Al por mayor</td></tr>
+      <tr class="hito"><td class="num">10 feb</td><td>Corte de pedidos de regalos.</td><td>Regalos</td></tr>
+      <tr class="hito"><td class="num">12 feb</td><td>Entregas en oficinas. Es el día principal.</td><td>Regalos</td></tr>
+      <tr class="hito"><td class="num">13 feb</td><td>Entregas en hogares.</td><td>Regalos</td></tr>
+      <tr><td class="num">14 feb</td><td>San Valentín y Super Bowl LXI. Sin anuncios; entregas solo bajo pedido y con recargo.</td><td>Cierre</td></tr>
+      <tr><td class="num">15 feb</td><td>Medir resultados y empezar la lista para el Día de la Madre (9 de mayo).</td><td>Medición</td></tr>
+    </tbody>
+  </table></div>
+  <p class="fuente"><a href="https://www.nbcmiami.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/" target="_blank" rel="noopener">Super Bowl LXI, domingo 14 de febrero de 2027 (NBC Miami)</a> · <a href="https://www.sekologistics.com/en/resource-hub/news/air-freight-market-update-november-2026-peak-season-disruption-advisory/" target="_blank" rel="noopener">SEKO: carga aérea antes del Año Nuevo Lunar</a> · <a href="https://www.fluentcargo.com/routes/bangkok-th/miami-us" target="_blank" rel="noopener">Bangkok–Miami: alrededor de 1 día con una conexión</a> · <a href="https://www.aphis.usda.gov/plant-imports/what-plant-material-requires-permit" target="_blank" rel="noopener">USDA APHIS</a> · <a href="https://www.hanafloristpos.com/blog/valentines-day-florists-checklist/" target="_blank" rel="noopener">Hana POS: las floristerías reservan de 6 a 8 semanas antes</a></p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Meta (Instagram y Facebook)</p>
+  <h2>Tres escenarios de inversión</h2>
+  <p class="lead">Calculado con los promedios de anuncios en EE. UU. de 2026: costo por mil impresiones de USD 7,73 a 11,60, costo por clic de 0,59 a 1,80 y costo por contacto de 14,59 a 42,95. Son estimaciones, no promesas.</p>
+  <div class="tabla"><table>
+    <thead><tr><th>Inversión total</th><th>Al por mayor (contactos)</th><th>Regalos (clics a la web o WhatsApp)</th><th>Volver a impactar a quien ya nos vio</th></tr></thead>
+    <tbody>
+      <tr><td class="num"><b>USD 300</b></td><td>USD 150, del 4 al 22 de enero · <b>4 a 10 contactos</b></td><td>USD 150, del 1 al 11 de febrero · <b>83 a 254 clics</b></td><td>Solo publicaciones y mensajes</td></tr>
+      <tr><td class="num"><b>USD 800</b></td><td>USD 350 · <b>8 a 24 contactos</b></td><td>USD 350 · <b>194 a 593 clics</b></td><td>USD 100 · 56 a 169 clics</td></tr>
+      <tr><td class="num"><b>USD 1.500</b></td><td>USD 600 · <b>14 a 41 contactos</b></td><td>USD 650 · <b>361 a 1.102 clics</b></td><td>USD 250 · 139 a 424 clics</td></tr>
+    </tbody>
+  </table></div>
+  <div class="dos">
+    <div class="caja">
+      <h3>Recomendación</h3>
+      <ul>
+        <li><b>USD 800</b>: alcanza para los dos frentes y para volver a impactar en la última semana.</li>
+        <li>Al por mayor: anuncios con formulario o con mensaje directo a WhatsApp, en todo Florida. Puerto Rico va en un conjunto aparte, como prueba.</li>
+        <li>Regalos: solo en los códigos postales donde entregamos, con Reels y carrusel por tipo de destinatario (pareja, amigos, oficina).</li>
+        <li>Medir por costo por conversación y por calidad del contacto: con estos montos, la campaña no sale de la fase de aprendizaje de Meta, que pide unos 50 resultados por semana.</li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>Lo que ya hace la competencia</h3>
+      <ul>
+        <li>Highland Flowers anuncia "Pre-Order Your Romance Box" desde el 17 de noviembre.</li>
+        <li>Mayoristas como Ensign Wholesale y Golden Garden ya pautan preventa de San Valentín.</li>
+        <li>En Miami, Maison la Fleur y Matoki MIA pautan regalos ("Made to be gifted").</li>
+        <li>Ninguno con orquídeas.</li>
+      </ul>
+      <p class="fuente">Biblioteca de anuncios de Meta, consulta del 1 de diciembre de 2026 (solo lectura).</p>
+    </div>
+  </div>
+  <p class="fuente"><a href="https://www.wordstream.com/wp-content/uploads/2026/09/ws-guide-facebook-ads-benchmarks-2026.pdf" target="_blank" rel="noopener">WordStream / LocaliQ, promedios de anuncios de Facebook 2026</a> · <a href="https://www.guptamedia.com/social-media-ads-cost" target="_blank" rel="noopener">Gupta Media, costo por mil impresiones por mes</a> · <a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta, públicos Advantage+</a> · <a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta, fase de aprendizaje</a></p>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Para decidir</p>
+  <h2>Lo que necesitamos de Daniel</h2>
+  <ul class="check">
+    <li>Precios de la finca para enero y febrero, y si suben por San Valentín. La página de la finca dice que febrero es temporada alta.</li>
+    <li>Costo real de un tallo puesto en Doral, para fijar los precios de preventa y de regalos.</li>
+    <li>Si hacemos preventa: fecha de corte (proponemos el 15 y el 22 de enero), pedido mínimo y forma de pago.</li>
+    <li>Qué regalos quiere vender (de los seis) y si aprueba la caja con logo y la vela.</li>
+    <li>Capacidad de entrega el 12 y el 13 de febrero: carros, personas y zonas.</li>
+    <li>Si entramos a Puerto Rico este año y con qué floristas.</li>
+    <li>Presupuesto de anuncios (300, 800 o 1.500 dólares) y la cuenta publicitaria de Meta.</li>
+  </ul>
+</div></section>
+
+<section><div class="ancho">
+  <p class="sobre">Fuentes</p>
+  <h2>De dónde sale cada dato</h2>
+  <p class="nota">Consultadas el 1 de diciembre de 2026. Las capturas de cada precio y las copias de Wayback Machine están guardadas con la investigación completa.</p>
+  <ul class="fuentes">
+    <li><a href="https://nrf.com/media-center/press-releases/valentine-s-day-spending-expected-to-reach-new-records" target="_blank" rel="noopener">NRF · Valentine's Day spending expected to reach new records (enero 2026)</a></li>
+    <li><a href="https://spiegel.medill.northwestern.edu/valentines-day-consumer-behavior/" target="_blank" rel="noopener">Northwestern Medill · Valentine's Day consumer behavior</a></li>
+    <li><a href="https://fortune.com/2024/02/14/when-to-buy-valentines-day-gift-flowers-procrastination/" target="_blank" rel="noopener">Fortune · When people buy Valentine's flowers (2024)</a></li>
+    <li><a href="https://safnow.org/2020/02/26/25-percent-of-american-adults-bought-v-day-flowers-or-plants/" target="_blank" rel="noopener">Society of American Florists · compradores de San Valentín (2020)</a></li>
+    <li><a href="https://www.floraldaily.com/article/9811742/steady-sales-tighter-margins-u-s-valentine-s-2026-survey-suggests-saturday-had-limited-impact" target="_blank" rel="noopener">FloralDaily · San Valentín 2026 en sábado</a></li>
+    <li><a href="https://floristsreview.com/?p=888132" target="_blank" rel="noopener">Florists' Review · Valentine's Day 2026</a></li>
+    <li><a href="https://trends.google.com/trends/explore?date=2021-12-01%202026-11-30&geo=US&q=orchids" target="_blank" rel="noopener">Google Trends · "orchids", EE. UU.</a></li>
+    <li><a href="https://finviz.com/news/288253/opentable-research-gen-z-ushers-in-new-era-for-valentines-day-centered-on-broader-celebrations-of-love" target="_blank" rel="noopener">OpenTable · investigación de San Valentín 2026</a></li>
+    <li><a href="https://www.wlrn.org/business/2026-02-09/valentine-flower-imports-increase-at-miami-airport-despite-tariffs-and-higher-costs-officials-say" target="_blank" rel="noopener">WLRN / AP · flores de San Valentín por Miami (2026)</a></li>
+    <li><a href="https://www.nbcmiami.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/" target="_blank" rel="noopener">NBC Miami · Super Bowl LXI el 14 de febrero de 2027</a></li>
+    <li><a href="https://www.sekologistics.com/en/resource-hub/news/air-freight-market-update-november-2026-peak-season-disruption-advisory/" target="_blank" rel="noopener">SEKO Logistics · carga aérea, noviembre 2026</a></li>
+    <li><a href="https://www.fluentcargo.com/routes/bangkok-th/miami-us" target="_blank" rel="noopener">Fluent Cargo · ruta Bangkok–Miami</a></li>
+    <li><a href="https://www.aphis.usda.gov/plant-imports/what-plant-material-requires-permit" target="_blank" rel="noopener">USDA APHIS · material vegetal regulado</a></li>
+    <li><a href="https://www.hanafloristpos.com/blog/valentines-day-florists-checklist/" target="_blank" rel="noopener">Hana Florist POS · lista de San Valentín para floristerías</a></li>
+    <li><a href="https://botanicawf.com/valentines-2026-cut-off-best-pricing-jan-21st/" target="_blank" rel="noopener">Botanica Wholesale · corte de preventa 2026</a></li>
+    <li><a href="https://safnow.org/2019/01/18/5-tactics-elicit-valentines-day-orders/" target="_blank" rel="noopener">SAF · tácticas para pedidos anticipados</a></li>
+    <li><a href="https://www.1800flowers.com/farm-fresh-orchids-146802" target="_blank" rel="noopener">1-800-Flowers · Exotic Breeze Orchids</a></li>
+    <li><a href="https://www.1800flowers.com/florist-delivered-long-stem-red-roses-161776" target="_blank" rel="noopener">1-800-Flowers · docena de rosas (precio de febrero 2026 en Wayback Machine)</a></li>
+    <li><a href="https://www.triasflowers.com/occasions/valentines-day-miami/" target="_blank" rel="noopener">Trias Flowers (Miami) · San Valentín</a></li>
+    <li><a href="https://urbanstems.com/collections/orchids" target="_blank" rel="noopener">UrbanStems · orquídeas y velas</a></li>
+    <li><a href="https://southflorals.com/pistils-and-petals/product/flora-gift-box-pink" target="_blank" rel="noopener">South Florals · Flora Gift Box</a></li>
+    <li><a href="https://financebuzz.com/cost-of-dozen-roses-each-state" target="_blank" rel="noopener">FinanceBuzz · precio de la docena de rosas 2026</a></li>
+    <li><a href="https://fiftyflowers.com/products/blue-dendrobium-orchids" target="_blank" rel="noopener">FiftyFlowers · Dendrobium</a></li>
+    <li><a href="https://fiftyflowers.com/products/orange-mokara-orchids" target="_blank" rel="noopener">FiftyFlowers · Mokara</a></li>
+    <li><a href="https://www.bloomsbythebox.com/orchid-flowers/" target="_blank" rel="noopener">Blooms By The Box · orquídeas</a></li>
+    <li><a href="https://flowerexplosion.com/collections/orchids" target="_blank" rel="noopener">Flower Explosion · orquídeas</a></li>
+    <li><a href="https://globalrose.com/flowers/orchids-sonia-qty.html" target="_blank" rel="noopener">GlobalRose · Sonia</a></li>
+    <li><a href="https://hawaiiflowerlei.com/product/single-strand-orchid-lei-classic-purple/" target="_blank" rel="noopener">Hawaii Flower Lei · lei de orquídea</a></li>
+    <li><a href="https://abcflora.com/collections/puerto-rico-flower-delivery/products/orchid-delivery-puerto-rico" target="_blank" rel="noopener">abcFlora · orquídeas en Puerto Rico</a></li>
+    <li><a href="https://www.primerahora.com/noticias/puerto-rico/notas/el-complejo-proceso-al-que-someten-a-las-flores-que-llegan-a-la-isla/" target="_blank" rel="noopener">Primera Hora · flores que llegan a la isla</a></li>
+    <li><a href="https://www.metro.pr/noticias/2026/02/12/san-valentin-impulsa-ciertos-comercios-mientras-la-economia-limita-expectativas-de-ventas" target="_blank" rel="noopener">Metro PR · San Valentín 2026</a></li>
+    <li><a href="https://nationalplantboard.org/uploads/1/3/6/7/136771235/puerto_rico_summary_of_plant_protection_regulation.pdf" target="_blank" rel="noopener">National Plant Board · reglas de Puerto Rico</a></li>
+    <li><a href="https://www.ups.com/assets/resources/webcontent/en_US/rate-service-guide-pr.pdf" target="_blank" rel="noopener">UPS · guía de servicio a Puerto Rico</a></li>
+    <li><a href="https://www.wordstream.com/wp-content/uploads/2026/09/ws-guide-facebook-ads-benchmarks-2026.pdf" target="_blank" rel="noopener">WordStream / LocaliQ · anuncios de Facebook 2026</a></li>
+    <li><a href="https://www.guptamedia.com/social-media-ads-cost" target="_blank" rel="noopener">Gupta Media · costo de anuncios por mes</a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="ancho">
+  DSL International Orchids · Propuesta interna para Daniel, no para publicar. Las imágenes de los regalos son propuestas hechas con IA; las flores reales son las de las fotos pequeñas.
+</div></footer>
+</body>
+</html>
