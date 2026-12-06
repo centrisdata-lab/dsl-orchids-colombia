@@ -31,7 +31,11 @@
   .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 800; color: var(--tinta); text-decoration: none; padding: 10px 18px; border: 1px solid #D7986F; background: var(--oro); }
   .btn.sec { background: #fff; font-weight: 700; border-color: #DFA392; }
   .btn small { font-weight: 600; color: var(--suave); }
-  .descargas.arriba { margin: 0 0 24px; }
+  .versiones { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 0 0 30px; }
+  .version { background: var(--papel); border: 1px solid var(--arena); padding: 18px 20px 20px; }
+  .version h3 { margin: 0 0 6px; font-size: 24px; }
+  .version p { margin: 0; color: var(--suave); font-size: 15px; }
+  @media (max-width: 700px) { .versiones { grid-template-columns: 1fr; } }
   .pliegos { display: grid; gap: 26px; }
   .pliego { justify-self: center; width: 100%; }
   .pliego.n1 { max-width: 460px; }
@@ -84,11 +88,21 @@
 
   <section>
     <h2>Catálogo de variedades</h2>
-    <p class="nota">Ocho páginas en tamaño media carta (5.5 × 8.5 pulgadas), en inglés, para grapar al lomo. Antes de imprimir, revise la selección de variedades y los nombres.</p>
-    <div class="descargas arriba">
-      <a class="btn" href="pdf/catalogo-dsl.pdf" download>Catálogo para WhatsApp y correo <small>1,9 MB</small></a>
-      <a class="btn sec" href="pdf/catalogo-dsl-imprenta.pdf" download>PDF para imprenta <small>7,3 MB</small></a>
-      <a class="btn sec" href="pdf/catalogo-dsl-marcas.pdf" download>Con marcas de corte <small>para imprenta tradicional</small></a>
+    <p class="nota">Ocho páginas en tamaño media carta (5.5 × 8.5 pulgadas), en inglés. Hay <b>dos versiones</b>: una digital para enviar a los clientes y otra para imprimir. Antes de usarlas, revise la selección de variedades y los nombres.</p>
+    <div class="versiones">
+      <div class="version">
+        <h3>Versión digital</h3>
+        <p>Para enviar por WhatsApp o correo. Es liviana, y al tocar el nombre de una variedad se abre un chat de WhatsApp para preguntar por ella. También tiene enlaces al correo, la web y Instagram.</p>
+        <div class="descargas"><a class="btn" href="pdf/catalogo-dsl.pdf" download>Descargar versión digital <small>2,0 MB</small></a></div>
+      </div>
+      <div class="version">
+        <h3>Versión para imprimir</h3>
+        <p>Con margen de corte de 0.125 pulgadas, lista para la imprenta. Trae los teléfonos y el código QR en lugar de los botones.</p>
+        <div class="descargas">
+          <a class="btn" href="pdf/catalogo-dsl-imprenta.pdf" download>Descargar versión para imprimir <small>7,3 MB</small></a>
+          <a class="btn sec" href="pdf/catalogo-dsl-marcas.pdf" download>Con marcas de corte <small>para imprenta tradicional</small></a>
+        </div>
+      </div>
     </div>
     <div class="pliegos">
     <figure class="pliego n1"><div><img src="img/catalogo-1.jpg" alt="Catálogo, página 1" loading="lazy"></div><figcaption>Portada</figcaption></figure>
