@@ -31,12 +31,7 @@
   .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 800; color: var(--tinta); text-decoration: none; padding: 10px 18px; border: 1px solid #D7986F; background: var(--oro); }
   .btn.sec { background: #fff; font-weight: 700; border-color: #DFA392; }
   .btn small { font-weight: 600; color: var(--suave); }
-  .versiones { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 0 0 30px; }
-  .version { background: var(--papel); border: 1px solid var(--arena); padding: 18px 20px 20px; }
-  .version h3 { margin: 0 0 6px; font-size: 24px; }
-  .version p { margin: 0; color: var(--suave); font-size: 15px; }
-  @media (max-width: 700px) { .versiones { grid-template-columns: 1fr; } }
-  .pliegos { display: grid; gap: 26px; }
+  .pliegos { display: grid; gap: 26px; margin: 26px 0 40px; }
   .pliego { justify-self: center; width: 100%; }
   .pliego.n1 { max-width: 460px; }
   .pliego.n2 { max-width: 920px; }
@@ -88,28 +83,31 @@
 
   <section>
     <h2>Catálogo de variedades</h2>
-    <p class="nota">Ocho páginas en tamaño media carta (5.5 × 8.5 pulgadas), en inglés. Hay <b>dos versiones</b>: una digital para enviar a los clientes y otra para imprimir. Antes de usarlas, revise la selección de variedades y los nombres.</p>
-    <div class="versiones">
-      <div class="version">
-        <h3>Versión digital</h3>
-        <p>Para enviar por WhatsApp o correo. Es liviana, y al tocar el nombre de una variedad se abre un chat de WhatsApp para preguntar por ella. También tiene enlaces al correo, la web y Instagram.</p>
-        <div class="descargas"><a class="btn" href="pdf/catalogo-dsl.pdf" download>Descargar versión digital <small>2,0 MB</small></a></div>
-      </div>
-      <div class="version">
-        <h3>Versión para imprimir</h3>
-        <p>Con margen de corte de 0.125 pulgadas, lista para la imprenta. Trae los teléfonos y el código QR en lugar de los botones.</p>
-        <div class="descargas">
-          <a class="btn" href="pdf/catalogo-dsl-imprenta.pdf" download>Descargar versión para imprimir <small>7,3 MB</small></a>
-          <a class="btn sec" href="pdf/catalogo-dsl-marcas.pdf" download>Con marcas de corte <small>para imprenta tradicional</small></a>
-        </div>
-      </div>
+    <p class="nota">Tamaño media carta (5.5 × 8.5 pulgadas), en inglés. Son <b>dos versiones</b>: una corta para imprimir y entregar en físico, y una completa y digital para enviar a los clientes. Antes de usarlas, revise la selección de variedades y los nombres.</p>
+
+    <h3>Para imprimir · 4 páginas</h3>
+    <p class="nota">Una sola hoja doblada por la mitad, con lo más representativo: Dendrobium natural y teñido, Mokara, Vanda, Oncidium, collar y cajita de flores sueltas. El código QR lleva a la página con todas las variedades.</p>
+    <div class="descargas">
+      <a class="btn" href="pdf/catalogo-dsl-imprimir.pdf" download>Descargar para imprimir <small>4,4 MB</small></a>
+      <a class="btn sec" href="pdf/catalogo-dsl-imprimir-marcas.pdf" download>Con marcas de corte <small>para imprenta tradicional</small></a>
     </div>
     <div class="pliegos">
-    <figure class="pliego n1"><div><img src="img/catalogo-1.jpg" alt="Catálogo, página 1" loading="lazy"></div><figcaption>Portada</figcaption></figure>
-    <figure class="pliego n2"><div><img src="img/catalogo-2.jpg" alt="Catálogo, página 2" loading="lazy"><img src="img/catalogo-3.jpg" alt="Catálogo, página 3" loading="lazy"></div><figcaption>Páginas 2 y 3 · Dendrobium</figcaption></figure>
-    <figure class="pliego n2"><div><img src="img/catalogo-4.jpg" alt="Catálogo, página 4" loading="lazy"><img src="img/catalogo-5.jpg" alt="Catálogo, página 5" loading="lazy"></div><figcaption>Páginas 4 y 5 · Dendrobium teñido y Mokara</figcaption></figure>
-    <figure class="pliego n2"><div><img src="img/catalogo-6.jpg" alt="Catálogo, página 6" loading="lazy"><img src="img/catalogo-7.jpg" alt="Catálogo, página 7" loading="lazy"></div><figcaption>Páginas 6 y 7 · Vanda, Oncidium, collares y flores sueltas</figcaption></figure>
-    <figure class="pliego n1"><div><img src="img/catalogo-8.jpg" alt="Catálogo, página 8" loading="lazy"></div><figcaption>Contraportada · cómo pedir y contactos</figcaption></figure>
+      <figure class="pliego n1"><div><img src="img/catalogo-imprimir-1.jpg" alt="Catálogo, página 1" loading="lazy"></div><figcaption>Portada</figcaption></figure>
+      <figure class="pliego n2"><div><img src="img/catalogo-imprimir-2.jpg" alt="Catálogo, página 2" loading="lazy"><img src="img/catalogo-imprimir-3.jpg" alt="Catálogo, página 3" loading="lazy"></div><figcaption>Páginas 2 y 3 · lo que se ve al abrirlo</figcaption></figure>
+      <figure class="pliego n1"><div><img src="img/catalogo-imprimir-4.jpg" alt="Catálogo, página 4" loading="lazy"></div><figcaption>Contraportada · cómo pedir y contactos</figcaption></figure>
+    </div>
+
+    <h3>Digital · 8 páginas</h3>
+    <p class="nota">El catálogo completo, liviano, para enviar por WhatsApp o correo. Al tocar el nombre de una variedad se abre un chat de WhatsApp para preguntar por ella, y trae enlaces al correo, la web y Instagram.</p>
+    <div class="descargas">
+      <a class="btn" href="pdf/catalogo-dsl.pdf" download>Descargar versión digital <small>2,0 MB</small></a>
+    </div>
+    <div class="pliegos">
+      <figure class="pliego n1"><div><img src="img/catalogo-digital-1.jpg" alt="Catálogo, página 1" loading="lazy"></div><figcaption>Portada</figcaption></figure>
+      <figure class="pliego n2"><div><img src="img/catalogo-digital-2.jpg" alt="Catálogo, página 2" loading="lazy"><img src="img/catalogo-digital-3.jpg" alt="Catálogo, página 3" loading="lazy"></div><figcaption>Páginas 2 y 3 · Dendrobium</figcaption></figure>
+      <figure class="pliego n2"><div><img src="img/catalogo-digital-4.jpg" alt="Catálogo, página 4" loading="lazy"><img src="img/catalogo-digital-5.jpg" alt="Catálogo, página 5" loading="lazy"></div><figcaption>Páginas 4 y 5 · Dendrobium teñido y Mokara</figcaption></figure>
+      <figure class="pliego n2"><div><img src="img/catalogo-digital-6.jpg" alt="Catálogo, página 6" loading="lazy"><img src="img/catalogo-digital-7.jpg" alt="Catálogo, página 7" loading="lazy"></div><figcaption>Páginas 6 y 7 · Vanda, Oncidium, collares y flores sueltas</figcaption></figure>
+      <figure class="pliego n1"><div><img src="img/catalogo-digital-8.jpg" alt="Catálogo, página 8" loading="lazy"></div><figcaption>Contraportada · cómo pedir y contactos</figcaption></figure>
     </div>
   </section>
 
@@ -121,7 +119,7 @@
         <li><b>Imprenta tradicional:</b> entregue el PDF "con marcas".</li>
         <li><b>Pida una prueba de color</b> antes del tiraje completo, porque el oro rosa puede salir más apagado en papel que en pantalla.</li>
         <li><b>Tarjetas:</b> cartulina de 16 pt con laminado mate suave al tacto (soft-touch). Si el presupuesto alcanza, el logo en <b>foil oro rosa</b> se ve mucho más elegante.</li>
-        <li><b>Catálogo:</b> pida un folleto de 8 páginas grapado al lomo, tamaño 5.5 × 8.5 pulgadas, en papel de 100 lb mate o satinado (silk).</li>
+        <li><b>Catálogo:</b> pida un folleto de 4 páginas (una hoja doblada), tamaño 5.5 × 8.5 pulgadas, en papel de 100 lb mate o satinado (silk).</li>
       </ul>
     </div>
   </section>
