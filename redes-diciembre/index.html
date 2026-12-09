@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Contenido de diciembre · DSL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root { --marfil:#FDF8F6; --papel:#FFFFFF; --lila:#F4EEF6; --arena:#ECD9D2; --tinta:#2C2224; --suave:#5C4E50; --cobre:#84503F;
+  --oro:linear-gradient(105deg,#D9A07C 0%,#F3C7A8 22%,#FBE2CC 38%,#E9B290 58%,#D7986F 80%,#EDBE9C 100%); color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--marfil); color: var(--tinta); font: 16px/1.6 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif; }
+img, video { max-width: 100%; display: block; }
+.ancho { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.08; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(36px, 6vw, 56px); margin: 8px 0 12px; }
+h2 { font-size: clamp(28px, 4vw, 38px); margin-bottom: 10px; }
+h3 { font-size: 26px; }
+.sobre { margin: 0; color: var(--cobre); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12.5px; }
+header.top { padding-block: 40px 28px; background: linear-gradient(180deg, #F8EAE5, var(--marfil)); border-bottom: 1px solid var(--arena); }
+.lead { font-size: 18px; color: var(--suave); max-width: 66ch; margin: 0; }
+section { padding-block: 38px 6px; }
+p { max-width: 70ch; }
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 18px; }
+.cifra { background: var(--papel); border: 1px solid var(--arena); padding: 14px 16px; }
+.cifra b { display: block; font-family: "Cormorant Garamond", serif; font-size: 34px; line-height: 1; }
+.cifra span { font-size: 14px; color: var(--suave); }
+.aviso { background: var(--lila); padding: 16px 20px; margin-top: 14px; }
+.aviso p { margin: 0 0 8px; } .aviso p:last-child { margin: 0; font-size: 13.5px; color: var(--suave); }
+.tabla { overflow-x: auto; background: var(--papel); border: 1px solid var(--arena); }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--arena); vertical-align: top; }
+thead th { font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--suave); background: #FBF1EC; }
+td a { color: var(--tinta); font-weight: 700; } .x { color: var(--cobre); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.pieza { background: var(--papel); border: 1px solid var(--arena); padding: 20px; margin-top: 18px; scroll-margin-top: 16px; }
+.pieza > header { display: flex; gap: 14px; align-items: flex-start; }
+.num { font-family: "Cormorant Garamond", serif; font-size: 34px; line-height: 1; color: var(--cobre); font-variant-numeric: lining-nums; }
+.meta { margin: 0 0 2px; font-size: 13px; font-weight: 700; color: var(--suave); text-transform: uppercase; letter-spacing: .06em; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.tag { font-size: 12.5px; font-weight: 700; padding: 3px 9px; }
+.tag.estado { background: #FBEBDD; color: #7A4A20; } .tag.real { background: #E6F3EC; color: #1F6A43; }
+.tag.ia { background: #F6E3DC; color: #7A2E2E; } .tag.extra { background: var(--oro); color: var(--tinta); }
+.medio { margin-top: 16px; }
+.medio > img { width: min(100%, 420px); box-shadow: 0 14px 30px -18px rgba(44,34,36,.5); }
+.medio > img.guion { width: 100%; }
+.medio video { width: min(100%, 300px); background: #000; }
+.tira { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+.tira img { flex: none; width: min(78%, 300px); scroll-snap-align: start; }
+.desl { font-size: 13px; color: var(--suave); margin: 4px 0 0; }
+.es { margin: 14px 0 0; }
+details { margin-top: 12px; border-top: 1px solid var(--arena); padding-top: 10px; }
+summary { cursor: pointer; font-weight: 800; font-size: 15px; }
+pre { white-space: pre-wrap; font: 14.5px/1.55 Manrope, sans-serif; background: var(--marfil); padding: 12px 14px; margin: 10px 0 0; }
+.guion-txt p { margin: 8px 0 0; font-size: 15px; } .guion-txt b { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--cobre); }
+fieldset.voto { border: 0; border-top: 1px solid var(--arena); margin: 14px 0 0; padding: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+legend { font-weight: 800; font-size: 15px; padding: 0; float: left; width: 100%; margin-bottom: 6px; }
+label { display: inline-flex; gap: 6px; align-items: center; min-height: 40px; cursor: pointer; font-weight: 600; }
+textarea { width: 100%; font: inherit; font-size: 15px; padding: 10px; border: 1px solid var(--arena); background: var(--marfil); color: var(--tinta); }
+ol.hist, ol.preg { padding-left: 20px; } ol.hist li, ol.preg li { margin-bottom: 8px; }
+ol.preg p { margin: 0 0 6px; font-weight: 600; }
+.enviar { position: sticky; bottom: 0; background: rgba(253,248,246,.96); border-top: 1px solid var(--arena); padding-block: 12px calc(12px + env(safe-area-inset-bottom, 0px)); margin-top: 30px; }
+.enviar .ancho { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button { font: inherit; font-weight: 800; font-size: 15px; min-height: 46px; padding: 10px 18px; border: 1px solid #D7986F; background: var(--oro); color: var(--tinta); cursor: pointer; }
+button.sec { background: #fff; border-color: #DFA392; font-weight: 700; }
+#estado { font-size: 14px; color: var(--suave); }
+#salida { width: 100%; }
+footer { padding-block: 26px 40px; font-size: 13px; color: var(--suave); }
+</style>
+</head>
+<body>
+<header class="top"><div class="ancho">
+  <p class="sobre">DSL International Orchids · Redes sociales</p>
+  <h1>Contenido para aprobar · 9 de diciembre a 4 de enero</h1>
+  <p class="lead">Hno Daniel, aquí está cada publicación con su imagen o video, el texto que llevaría y la fecha. Marque si la aprueba o qué cambiaría, y al final toque «Copiar mis respuestas» para enviárnoslas por WhatsApp. Nada se publica sin su aprobación.</p>
+</div></header>
+
+<main class="ancho">
+<section>
+  <h2>Resumen</h2>
+  <div class="cifras">
+    <div class="cifra"><b>15</b><span>publicaciones: las 12 acordadas y 3 extra sin costo</span></div>
+    <div class="cifra"><b>14</b><span>historias planeadas, más compartir cada publicación</span></div>
+    <div class="cifra"><b>3</b><span>reels nuevos, dos con su voz</span></div>
+    <div class="cifra"><b>2</b><span>idiomas: inglés para EE. UU. y español para Puerto Rico</span></div>
+  </div>
+  <div class="aviso">
+    <p><b>Por qué damos prioridad a fotos y videos reales.</b> El 2 de diciembre Instagram anunció que el contenido realista hecho con inteligencia artificial que no lleve etiqueta deja de recomendarse a personas nuevas. Según Instagram, la etiqueta en sí no reduce el alcance. Por eso las piezas nuevas usan fotos y videos reales de la finca, y las que tienen escenas hechas con IA se publican con su etiqueta.</p>
+    <p>Fuentes: <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">TechCrunch, 2 dic 2026</a> · <a href="https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/">Meta: cómo identificar contenido de IA</a> · <a href="https://transparency.meta.com/governance/tracking-impact/labeling-ai-content">Meta: etiquetado de contenido de IA</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>Calendario</h2>
+  <div class="tabla"><table><thead><tr><th>Fecha</th><th>Publicación</th><th>Formato</th><th>Estado</th></tr></thead><tbody><tr><td>Mié 9 dic</td><td><a href="#v1">Your flowers shouldn&#x27;t die before the event</a></td><td>Reel</td><td>Lista</td></tr><tr><td>Vie 11 dic</td><td><a href="#c1">Variety of the week: Mokara Tangerine</a></td><td>Imagen</td><td>Lista</td></tr><tr><td>Lun 14 dic</td><td><a href="#p3">3 mistakes that ruin your orchids</a></td><td>Carrusel</td><td>Lista</td></tr><tr><td>Mié 16 dic</td><td><a href="#r1">Conozca DSL International Orchids</a> <b class="x">extra</b></td><td>Reel con su voz</td><td>Por grabar · necesita su voz</td></tr><tr><td>Jue 17 dic</td><td><a href="#c2">Lobby flowers that last all week</a></td><td>Imagen</td><td>Lista</td></tr><tr><td>Vie 18 dic</td><td><a href="#n5">Our orchid catalog</a> <b class="x">extra</b></td><td>Carrusel</td><td>Nueva · borrador</td></tr><tr><td>Lun 21 dic</td><td><a href="#n1">Happy Holidays from our farm</a></td><td>Imagen</td><td>Nueva · borrador</td></tr><tr><td>Mié 23 dic</td><td><a href="#r2">Holiday season, orchid season</a></td><td>Reel</td><td>Por producir · con videos reales</td></tr><tr><td>Sáb 26 dic</td><td><a href="#c3">Orchids in your wedding colors</a></td><td>Imagen</td><td>Lista</td></tr><tr><td>Lun 28 dic</td><td><a href="#p5">How to order, with no surprises</a></td><td>Carrusel</td><td>Lista</td></tr><tr><td>Mar 29 dic</td><td><a href="#n4">Real color from Thailand</a></td><td>Imagen</td><td>Nueva · borrador</td></tr><tr><td>Jue 31 dic</td><td><a href="#n2">A fresh start, fresh orchids</a></td><td>Imagen</td><td>Nueva · borrador</td></tr><tr><td>Vie 2 ene</td><td><a href="#n3">Puerto Rico: orquídeas frescas de Tailandia</a> <b class="x">extra</b></td><td>Imagen</td><td>Nueva · borrador</td></tr><tr><td>Sáb 3 ene</td><td><a href="#r3">De la finca a Florida y Puerto Rico</a></td><td>Reel con su voz</td><td>Por grabar · necesita su voz</td></tr><tr><td>Dom 4 ene</td><td><a href="#c4">Valentine&#x27;s Day starts now (preventa)</a></td><td>Imagen</td><td>Lista</td></tr></tbody></table></div>
+  <p style="font-size:14px;color:var(--suave)">Cada publicación sale en Instagram, Facebook y TikTok. Los reels también salen en YouTube Shorts.</p>
+</section>
+
+<section>
+  <h2>Las publicaciones</h2>
+  <article class="pieza" id="v1" data-id="v1" data-titulo="Mié 9 dic · Your flowers shouldn&#x27;t die before the event">
+  <header><span class="num">01</span><div><p class="meta">Mié 9 dic · Reel · Inglés</p><h3>Your flowers shouldn&#x27;t die before the event</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><video controls playsinline preload="none" poster="img/v1-portada.jpg" src="video/v1-reel-en.mp4"></video></div>
+  <p class="es">Los dolores del cliente (flores marchitas, cajas maltratadas) y la orquídea como solución, con tomas reales de la finca.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Flowers that wilt in the heat. Boxes that arrive damaged. Arrangements you replace every week. If you work with flowers, you’ve been there.
+
+Cut orchids last longer: a well-cared-for Dendrobium lasts more than 14 days in the vase*.
+
+We import orchids from Thailand for hotels, events, florists and restaurants in Florida and Puerto Rico. Real-photo catalog and quotes at dslorchids.com.
+
+*Floralife care guide for Dendrobium.
+
+#orchids #miamiflorist #eventflorals #weddingflowers #hotelflowers</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-v1" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-v1" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-v1" value="No publicar"> No publicar</label>
+    <textarea name="c-v1" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="c1" data-id="c1" data-titulo="Vie 11 dic · Variety of the week: Mokara Tangerine">
+  <header><span class="num">02</span><div><p class="meta">Vie 11 dic · Imagen · Inglés</p><h3>Variety of the week: Mokara Tangerine</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><img class="" src="img/c1.jpg" alt="Variety of the week: Mokara Tangerine" loading="lazy"></div>
+  <p class="es">Variedad destacada. Necesitamos confirmar que haya Tangerine disponible en diciembre.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Meet Mokara Tangerine: vivid orange, 11 to 13 days in the vase with proper care*. Made for bars, tables and tropical events.
+
+Ask for availability on WhatsApp: +1 305 240 8717, or see it at dslorchids.com.
+
+*Postharvest study of Mokara hybrids, Thailand.
+
+#orchids #mokara #miamiflorist #eventflorals #tropicalflowers</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-c1" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-c1" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-c1" value="No publicar"> No publicar</label>
+    <textarea name="c-c1" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="p3" data-id="p3" data-titulo="Lun 14 dic · 3 mistakes that ruin your orchids">
+  <header><span class="num">03</span><div><p class="meta">Lun 14 dic · Carrusel · Inglés</p><h3>3 mistakes that ruin your orchids</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><div class="tira"><img src="img/p3-01.jpg" alt="Lámina 1" loading="lazy"><img src="img/p3-02.jpg" alt="Lámina 2" loading="lazy"><img src="img/p3-03.jpg" alt="Lámina 3" loading="lazy"><img src="img/p3-04.jpg" alt="Lámina 4" loading="lazy"><img src="img/p3-05.jpg" alt="Lámina 5" loading="lazy"><img src="img/p3-06.jpg" alt="Lámina 6" loading="lazy"><img src="img/p3-07.jpg" alt="Lámina 7" loading="lazy"><img src="img/p3-08.jpg" alt="Lámina 8" loading="lazy"><img src="img/p3-09.jpg" alt="Lámina 9" loading="lazy"></div><p class="desl">Deslice para ver todas las láminas →</p></div>
+  <p class="es">Guía de cuidados para floristerías y eventos: la gente la guarda y la comparte.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>A well-cared-for cut orchid can last more than two weeks. When it fails by day three, it’s almost always one of these mistakes:
+
+1. Storing it in the coldest fridge. Keep it between 55 and 65 °F.
+2. Leaving it near ripe fruit.
+3. Putting it in water without recutting the stem.
+
+Save this guide for your next event and send it to whoever receives the flowers.
+
+Sources: Floralife and Society of American Florists care guides.
+
+#florist #orchids #weddingflowers #eventflorals #flowercare</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-p3" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-p3" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-p3" value="No publicar"> No publicar</label>
+    <textarea name="c-p3" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="r1" data-id="r1" data-titulo="Mié 16 dic · Conozca DSL International Orchids">
+  <header><span class="num">04</span><div><p class="meta">Mié 16 dic · Reel con su voz · Inglés o español</p><h3>Conozca DSL International Orchids</h3>
+  <p class="tags"><span class="tag estado">Por grabar · necesita su voz</span><span class="tag real">Foto o video real</span><span class="tag extra">Extra · valor agregado</span></p></div></header>
+  <div class="medio"><img class="guion" src="img/r1-guion.jpg" alt="Conozca DSL International Orchids" loading="lazy"></div>
+  <p class="es">Usted se presenta con su voz sobre tomas reales de la finca. A Instagram le gusta ver a la persona detrás de la marca.</p>
+  <details class="guion-txt" open><summary>Guion para grabar: Conozca DSL (unos 25 segundos)</summary>
+<p><b>Español</b> Hola, soy Daniel Mejía, de DSL International Orchids. Somos una empresa familiar. Traemos orquídeas cortadas desde Tailandia para floristerías, diseñadores, hoteles y eventos en Florida y Puerto Rico: Dendrobium, Mokara, Vanda, collares y flores sueltas. Escríbanos por WhatsApp y con gusto le ayudamos con su pedido.</p><p><b>English</b> Hi, I&#x27;m Daniel Mejía from DSL International Orchids. We&#x27;re a family business bringing fresh cut orchids from Thailand to florists, designers, hotels and events in Florida and Puerto Rico: Dendrobium, Mokara, Vanda, leis and loose blooms. Message us on WhatsApp and we&#x27;ll gladly help you with your order.</p></details>
+  <details class="texto"><summary>Texto para publicar</summary><pre>Meet DSL International Orchids: a family business bringing fresh cut orchids from Thailand to florists, designers, hotels and events in Florida and Puerto Rico.
+
+Message us on WhatsApp: +1 305 240 8717
+
+#orchids #familybusiness #miamiflorist #puertorico #eventflorals</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-r1" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-r1" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-r1" value="No publicar"> No publicar</label>
+    <textarea name="c-r1" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="c2" data-id="c2" data-titulo="Jue 17 dic · Lobby flowers that last all week">
+  <header><span class="num">05</span><div><p class="meta">Jue 17 dic · Imagen · Inglés</p><h3>Lobby flowers that last all week</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><img class="" src="img/c2.jpg" alt="Lobby flowers that last all week" loading="lazy"></div>
+  <p class="es">Para hoteles: flores de recepción que duran toda la semana.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Lobby flowers that look fresh all week. Dendrobium lasts more than 14 days in the vase with proper care*, and we deliver on your schedule: weekly, biweekly or monthly. Price and delivery confirmed before you pay.
+
+Set up your delivery on WhatsApp: +1 305 240 8717.
+
+*Floralife care guide for Dendrobium.
+
+#hotelflowers #hospitality #miamihotels #orchids #lobbydesign</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-c2" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-c2" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-c2" value="No publicar"> No publicar</label>
+    <textarea name="c-c2" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="n5" data-id="n5" data-titulo="Vie 18 dic · Our orchid catalog">
+  <header><span class="num">06</span><div><p class="meta">Vie 18 dic · Carrusel · Inglés</p><h3>Our orchid catalog</h3>
+  <p class="tags"><span class="tag estado">Nueva · borrador</span><span class="tag real">Foto o video real</span><span class="tag extra">Extra · valor agregado</span></p></div></header>
+  <div class="medio"><div class="tira"><img src="img/n5-01.jpg" alt="Lámina 1" loading="lazy"><img src="img/n5-02.jpg" alt="Lámina 2" loading="lazy"><img src="img/n5-03.jpg" alt="Lámina 3" loading="lazy"><img src="img/n5-04.jpg" alt="Lámina 4" loading="lazy"><img src="img/n5-05.jpg" alt="Lámina 5" loading="lazy"><img src="img/n5-06.jpg" alt="Lámina 6" loading="lazy"><img src="img/n5-07.jpg" alt="Lámina 7" loading="lazy"><img src="img/n5-08.jpg" alt="Lámina 8" loading="lazy"></div><p class="desl">Deslice para ver todas las láminas →</p></div>
+  <p class="es">El catálogo nuevo en carrusel, con fotos reales. Sale cuando usted apruebe el catálogo.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Our orchid catalog: Dendrobium, dyed colors, Mokara, Vanda, Oncidium, leis and loose blooms, with real photos, grades and stems per box.
+
+Save it and ask us for the PDF on WhatsApp: +1 305 240 8717
+
+#orchids #wholesaleflowers #florist #dendrobium #mokara</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-n5" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-n5" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-n5" value="No publicar"> No publicar</label>
+    <textarea name="c-n5" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="n1" data-id="n1" data-titulo="Lun 21 dic · Happy Holidays from our farm">
+  <header><span class="num">07</span><div><p class="meta">Lun 21 dic · Imagen · Inglés</p><h3>Happy Holidays from our farm</h3>
+  <p class="tags"><span class="tag estado">Nueva · borrador</span><span class="tag real">Foto o video real</span></p></div></header>
+  <div class="medio"><img class="" src="img/n1.jpg" alt="Happy Holidays from our farm" loading="lazy"></div>
+  <p class="es">Saludo de fiestas con la foto real del equipo de la finca en Tailandia.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Happy Holidays from DSL International Orchids and our team in Thailand. Thank you to every florist, designer, hotel and restaurant who chose our orchids this year.
+
+Planning a holiday event? WhatsApp +1 305 240 8717
+
+#orchids #happyholidays #miamiflorist #puertorico #eventflorals</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-n1" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-n1" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-n1" value="No publicar"> No publicar</label>
+    <textarea name="c-n1" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="r2" data-id="r2" data-titulo="Mié 23 dic · Holiday season, orchid season">
+  <header><span class="num">08</span><div><p class="meta">Mié 23 dic · Reel · Inglés</p><h3>Holiday season, orchid season</h3>
+  <p class="tags"><span class="tag estado">Por producir · con videos reales</span><span class="tag real">Foto o video real</span></p></div></header>
+  <div class="medio"><img class="guion" src="img/r2-guion.jpg" alt="Holiday season, orchid season" loading="lazy"></div>
+  <p class="es">Reel de temporada solo con videos reales de la finca (variedades, empaque y cajas), con textos cortos y música.</p>
+  <details class="guion-txt" open><summary>Textos en pantalla: Temporada (sin voz: textos en pantalla y música)</summary>
+<p><b>Español</b> 1. Temporada de fiestas, temporada de orquídeas · 2. Recepciones de hotel · 3. Mesas de fiesta · 4. Eventos de fin de año · 5. Frescas desde Tailandia · 6. Pida por WhatsApp +1 305 240 8717</p><p><b>English</b> 1. Holiday season, orchid season · 2. Hotel lobbies · 3. Holiday tables · 4. Year-end events · 5. Fresh from Thailand · 6. Order on WhatsApp +1 305 240 8717</p></details>
+  <details class="texto"><summary>Texto para publicar</summary><pre>Holiday season is orchid season: lobbies, tables and year-end events, with fresh cut orchids from Thailand.
+
+Order on WhatsApp: +1 305 240 8717
+
+#orchids #holidaydecor #eventflorals #hotelflowers #miamiflorist</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-r2" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-r2" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-r2" value="No publicar"> No publicar</label>
+    <textarea name="c-r2" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="c3" data-id="c3" data-titulo="Sáb 26 dic · Orchids in your wedding colors">
+  <header><span class="num">09</span><div><p class="meta">Sáb 26 dic · Imagen · Inglés</p><h3>Orchids in your wedding colors</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><img class="" src="img/c3.jpg" alt="Orchids in your wedding colors" loading="lazy"></div>
+  <p class="es">Bodas y eventos. La imagen dice &quot;More than 70 varieties&quot;: la cambiamos si usted no confirma el número.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>White, fuchsia, dyed blue, yellow: orchids in your wedding colors. Dozens of varieties with real photos, and volume quotes for your date.
+
+Request your event quote on WhatsApp: +1 305 240 8717, or at dslorchids.com.
+
+#weddingflowers #miamiwedding #eventflorals #orchids #weddingplanner</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-c3" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-c3" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-c3" value="No publicar"> No publicar</label>
+    <textarea name="c-c3" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="p5" data-id="p5" data-titulo="Lun 28 dic · How to order, with no surprises">
+  <header><span class="num">10</span><div><p class="meta">Lun 28 dic · Carrusel · Inglés</p><h3>How to order, with no surprises</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><div class="tira"><img src="img/p5-01.jpg" alt="Lámina 1" loading="lazy"><img src="img/p5-02.jpg" alt="Lámina 2" loading="lazy"><img src="img/p5-03.jpg" alt="Lámina 3" loading="lazy"><img src="img/p5-04.jpg" alt="Lámina 4" loading="lazy"><img src="img/p5-05.jpg" alt="Lámina 5" loading="lazy"><img src="img/p5-06.jpg" alt="Lámina 6" loading="lazy"><img src="img/p5-07.jpg" alt="Lámina 7" loading="lazy"></div><p class="desl">Deslice para ver todas las láminas →</p></div>
+  <p class="es">Cómo pedir en tres pasos, antes de que arranque la temporada.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Ordering imported flowers isn’t complicated:
+
+1. Choose from the catalog, with real photos.
+2. We confirm price, availability and date in writing. You pay nothing until you approve the quote.
+3. Receive on the agreed date.
+
+Text CATALOG on WhatsApp or call +1 305 240 8717, or see the catalog at dslorchids.com.
+
+#orchids #wholesaleflowers #miamiflorist #eventflorals #hotelflowers</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-p5" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-p5" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-p5" value="No publicar"> No publicar</label>
+    <textarea name="c-p5" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="n4" data-id="n4" data-titulo="Mar 29 dic · Real color from Thailand">
+  <header><span class="num">11</span><div><p class="meta">Mar 29 dic · Imagen · Inglés</p><h3>Real color from Thailand</h3>
+  <p class="tags"><span class="tag estado">Nueva · borrador</span><span class="tag real">Foto o video real</span></p></div></header>
+  <div class="medio"><img class="" src="img/n4.jpg" alt="Real color from Thailand" loading="lazy"></div>
+  <p class="es">Fotos reales de Mokara amarilla y roja y de Dendrobium teñido azul, tomadas en la finca.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Straight from the farm: yellow and red Mokara and dyed blue Dendrobium, photographed at our grower in Thailand.
+
+Ask for this week&#x27;s availability on WhatsApp: +1 305 240 8717
+
+#mokara #orchids #tropicalflowers #miamiflorist #eventflorals</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-n4" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-n4" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-n4" value="No publicar"> No publicar</label>
+    <textarea name="c-n4" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="n2" data-id="n2" data-titulo="Jue 31 dic · A fresh start, fresh orchids">
+  <header><span class="num">12</span><div><p class="meta">Jue 31 dic · Imagen · Inglés</p><h3>A fresh start, fresh orchids</h3>
+  <p class="tags"><span class="tag estado">Nueva · borrador</span><span class="tag real">Foto o video real</span></p></div></header>
+  <div class="medio"><img class="" src="img/n2.jpg" alt="A fresh start, fresh orchids" loading="lazy"></div>
+  <p class="es">Año Nuevo, y aviso de que la preventa de Amor y Amistad abre en enero.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Cheers to 2027! A fresh start, fresh orchids.
+
+Valentine&#x27;s Day pre-orders open in January: write to us on WhatsApp to reserve your stems. +1 305 240 8717
+
+#orchids #valentinesday #florist #wholesaleflowers #newyear</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-n2" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-n2" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-n2" value="No publicar"> No publicar</label>
+    <textarea name="c-n2" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="n3" data-id="n3" data-titulo="Vie 2 ene · Puerto Rico: orquídeas frescas de Tailandia">
+  <header><span class="num">13</span><div><p class="meta">Vie 2 ene · Imagen · Español</p><h3>Puerto Rico: orquídeas frescas de Tailandia</h3>
+  <p class="tags"><span class="tag estado">Nueva · borrador</span><span class="tag real">Foto o video real</span><span class="tag extra">Extra · valor agregado</span></p></div></header>
+  <div class="medio"><img class="" src="img/n3.jpg" alt="Puerto Rico: orquídeas frescas de Tailandia" loading="lazy"></div>
+  <p class="es">Pieza en español para Puerto Rico, que es una parte grande de sus ventas.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Puerto Rico: orquídeas frescas de Tailandia para floristerías, diseñadores, restaurantes y eventos. Dendrobium, Mokara, Vanda, collares y flores sueltas.
+
+Confirmamos precio y fecha de entrega antes de que pagues. Escríbenos por WhatsApp: +1 305 240 8717
+
+#puertorico #floristeriaspr #orquideas #eventospr #bodaspr</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-n3" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-n3" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-n3" value="No publicar"> No publicar</label>
+    <textarea name="c-n3" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="r3" data-id="r3" data-titulo="Sáb 3 ene · De la finca a Florida y Puerto Rico">
+  <header><span class="num">14</span><div><p class="meta">Sáb 3 ene · Reel con su voz · Inglés o español</p><h3>De la finca a Florida y Puerto Rico</h3>
+  <p class="tags"><span class="tag estado">Por grabar · necesita su voz</span><span class="tag real">Foto o video real</span></p></div></header>
+  <div class="medio"><img class="guion" src="img/r3-guion.jpg" alt="De la finca a Florida y Puerto Rico" loading="lazy"></div>
+  <p class="es">Usted cuenta, con su voz, cómo llega la orquídea desde la finca. Prepara la temporada de Amor y Amistad.</p>
+  <details class="guion-txt" open><summary>Guion para grabar: De la finca a Florida y Puerto Rico (unos 30 segundos)</summary>
+<p><b>Español</b> Así llega una orquídea a su floristería. Se cultiva en la finca en Tailandia, se corta, se clasifica por grado y se empaca con cuidado. Luego viaja en avión hasta Miami. Para la semana de Amor y Amistad programamos varios vuelos, para que la flor llegue lo más fresca posible. Haga su pedido con tiempo por WhatsApp.</p><p><b>English</b> This is how an orchid gets to your shop. It&#x27;s grown at the farm in Thailand, cut, graded and packed with care. Then it flies to Miami. For Valentine&#x27;s week we schedule several flights, so your flowers arrive as fresh as possible. Place your order early on WhatsApp.</p></details>
+  <details class="texto"><summary>Texto para publicar</summary><pre>From our grower in Thailand to your shop: grown, cut, graded and packed with care, then flown to Miami. For Valentine&#x27;s week we schedule extra flights so your orchids arrive as fresh as possible.
+
+Pre-order early on WhatsApp: +1 305 240 8717
+
+#orchids #valentinesday #florist #wholesaleflowers #puertorico</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-r3" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-r3" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-r3" value="No publicar"> No publicar</label>
+    <textarea name="c-r3" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article><article class="pieza" id="c4" data-id="c4" data-titulo="Dom 4 ene · Valentine&#x27;s Day starts now (preventa)">
+  <header><span class="num">15</span><div><p class="meta">Dom 4 ene · Imagen · Inglés</p><h3>Valentine&#x27;s Day starts now (preventa)</h3>
+  <p class="tags"><span class="tag estado">Lista</span><span class="tag ia">Lleva escenas hechas con IA: se publica con la etiqueta de IA de Meta</span></p></div></header>
+  <div class="medio"><img class="" src="img/c4.jpg" alt="Valentine&#x27;s Day starts now (preventa)" loading="lazy"></div>
+  <p class="es">Arranca la preventa para floristerías, el mismo día que la campaña de Meta. Le agregamos las fechas y condiciones cuando usted nos dé las reglas.</p>
+  
+  <details class="texto"><summary>Texto para publicar</summary><pre>Florists: Valentine’s Day starts now. Pre-order your orchids and secure your stems for February 14.
+
+Pre-order on WhatsApp: +1 305 240 8717.
+
+#valentinesday #florist #wholesaleflowers #orchids #puertorico</pre></details>
+  <fieldset class="voto"><legend>Su respuesta</legend>
+    <label><input type="radio" name="v-c4" value="Aprobado"> Aprobado</label>
+    <label><input type="radio" name="v-c4" value="Con cambios"> Con cambios</label>
+    <label><input type="radio" name="v-c4" value="No publicar"> No publicar</label>
+    <textarea name="c-c4" rows="2" placeholder="Comentario o cambio (opcional)"></textarea>
+  </fieldset>
+</article>
+</section>
+
+<section>
+  <h2>Historias</h2>
+  <p>Además de compartir cada publicación en historias, estas son las propias, 3 o 4 por semana:</p>
+  <ol class="hist"><li><b>Mié 9 dic</b> Compartir el reel y encuesta: «¿Qué decoras esta temporada? Hotel · Evento · Restaurante · Floristería»</li><li><b>Jue 10 dic</b> Video real de 10 segundos del corte en la finca: «Cortadas en Tailandia»</li><li><b>Vie 11 dic</b> Mokara Tangerine con botón de enlace a WhatsApp: «Pregunta por disponibilidad»</li><li><b>Lun 14 dic</b> Prueba: «¿Las orquídeas azules son naturales? Sí / No», y al día siguiente la respuesta</li><li><b>Mar 15 dic</b> Video real del empaque: «Así se empacan tus flores»</li><li><b>Mié 16 dic</b> Compartir su reel y caja de preguntas: «Pregúntale a Daniel sobre orquídeas»</li><li><b>Vie 18 dic</b> Catálogo: enlace al PDF digital</li><li><b>Lun 21 dic</b> Video del equipo de la finca saludando: «Felices fiestas desde Tailandia»</li><li><b>Mar 22 dic</b> Encuesta: «¿Tu color para San Valentín? Rojo · Rosado · Blanco · Azul»</li><li><b>Lun 28 dic</b> Cómo pedir, con enlace a WhatsApp</li><li><b>Mar 29 dic</b> Fotos reales de Mokara: «Disponibilidad de esta semana»</li><li><b>Jue 31 dic</b> Saludo de Año Nuevo con la pieza del día</li><li><b>Vie 2 ene</b> En español: «¿Estás en Puerto Rico? Escríbenos» con enlace a WhatsApp</li><li><b>Sáb 3 ene</b> Cuenta regresiva: «La preventa de San Valentín abre mañana»</li></ol>
+</section>
+
+<section>
+  <h2>Preguntas para usted</h2>
+  <ol class="preg"><li><p>¿Grabará los audios en inglés, en español (con subtítulos en inglés) o en los dos idiomas?</p><textarea name="q-0" rows="2" placeholder="Su respuesta"></textarea></li><li><p>Opcional: ¿nos autoriza a clonar su voz con inteligencia artificial para algunos videos cortos? Si sí, Instagram exige marcarlos como contenido hecho con IA.</p><textarea name="q-1" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Hay Mokara Tangerine disponible en diciembre?</p><textarea name="q-2" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Confirmamos el dato &quot;más de 70 variedades&quot;? Por ahora lo quitamos de los textos.</p><textarea name="q-3" rows="2" placeholder="Su respuesta"></textarea></li><li><p>En la pieza de Puerto Rico, ¿agregamos los arreglos para funerarias, o lo dejamos así?</p><textarea name="q-4" rows="2" placeholder="Su respuesta"></textarea></li><li><p>Para la pieza del 4 de enero y la campaña: fechas para recibir pre-órdenes, fechas de entrega y precios.</p><textarea name="q-5" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Puede conseguir videos cortos desde Tailandia o de un cliente en Miami recibiendo el producto? Nosotros los editamos.</p><textarea name="q-6" rows="2" placeholder="Su respuesta"></textarea></li></ol>
+</section>
+
+<section>
+  <h2>Lo que sigue en enero</h2>
+  <p>El 4 de enero arranca la campaña de Amor y Amistad en Meta, en EE. UU. y Puerto Rico, con el presupuesto que usted defina (habló de unos 10 dólares diarios). La dejamos armada en diciembre y no se gasta nada sin su aprobación. Los pedidos entran por WhatsApp, correo o teléfono.</p>
+</section>
+</main>
+
+<div class="enviar"><div class="ancho">
+  <button id="copiar">Copiar mis respuestas</button>
+  <button class="sec" id="todo">Aprobar todas</button>
+  <span id="estado">Sus respuestas se guardan en este teléfono o computador.</span>
+  <textarea id="salida" rows="6" hidden readonly></textarea>
+</div></div>
+<footer class="ancho">DSL International Orchids · Propuesta de contenido de diciembre 2026. Página privada, sin indexar.</footer>
+
+<script>
+(function () {
+  var CLAVE = "dsl-redes-dic-2026";
+  var datos = {};
+  try { datos = JSON.parse(localStorage.getItem(CLAVE) || "{}"); } catch (e) {}
+  var campos = document.querySelectorAll("input[type=radio], textarea[name]");
+  campos.forEach(function (c) {
+    if (c.type === "radio") { if (datos[c.name] === c.value) c.checked = true; }
+    else if (datos[c.name]) c.value = datos[c.name];
+    c.addEventListener("change", guardar); c.addEventListener("input", guardar);
+  });
+  function guardar() {
+    campos.forEach(function (c) {
+      if (c.type === "radio") { if (c.checked) datos[c.name] = c.value; }
+      else datos[c.name] = c.value;
+    });
+    try { localStorage.setItem(CLAVE, JSON.stringify(datos)); } catch (e) {}
+  }
+  document.getElementById("todo").addEventListener("click", function () {
+    document.querySelectorAll("input[value=Aprobado]").forEach(function (r) { r.checked = true; });
+    guardar(); document.getElementById("estado").textContent = "Marcamos todas como aprobadas. Puede cambiar las que quiera.";
+  });
+  document.getElementById("copiar").addEventListener("click", function () {
+    guardar();
+    var t = ["Respuestas de Daniel · contenido de diciembre", ""];
+    document.querySelectorAll(".pieza").forEach(function (p) {
+      var id = p.dataset.id, v = datos["v-" + id] || "Sin responder", c = (datos["c-" + id] || "").trim();
+      t.push(p.dataset.titulo + ": " + v + (c ? " (" + c + ")" : ""));
+    });
+    var q = document.querySelectorAll("ol.preg li");
+    if (q.length) { t.push("", "Preguntas:"); }
+    q.forEach(function (li, i) { var r = (datos["q-" + i] || "").trim(); if (r) t.push((i + 1) + ". " + r); });
+    var texto = t.join("\n"), salida = document.getElementById("salida");
+    salida.value = texto; salida.hidden = false;
+    var ok = function () { document.getElementById("estado").textContent = "Copiado. Péguelo en WhatsApp."; };
+    var falla = function () { salida.focus(); salida.select(); document.getElementById("estado").textContent = "Seleccione el texto de abajo y cópielo."; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(ok, falla); else falla();
+  });
+})();
+</script>
+</body>
+</html>
