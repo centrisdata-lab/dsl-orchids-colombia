@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Redes de DSL · temporada de Valentine's 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root { --marfil:#FDF8F6; --papel:#FFFFFF; --lila:#F4EEF6; --rosa:#FBEDEA; --arena:#ECD9D2; --tinta:#2C2224; --suave:#5C4E50; --cobre:#84503F; --verde:#1F7A4D;
+  --oro:linear-gradient(105deg,#D9A07C 0%,#F3C7A8 22%,#FBE2CC 38%,#E9B290 58%,#D7986F 80%,#EDBE9C 100%); color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--marfil); color: var(--tinta); font: 16px/1.6 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif; }
+img, video { max-width: 100%; display: block; }
+a { color: var(--tinta); }
+.ancho { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.08; text-wrap: balance; margin: 0; font-variant-numeric: lining-nums; }
+h1 { font-size: clamp(36px, 6vw, 58px); margin: 8px 0 12px; }
+h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 8px; }
+h3 { font-size: clamp(24px, 3vw, 30px); }
+p { max-width: 72ch; }
+.sobre { margin: 0; color: var(--cobre); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 12.5px; }
+header.top { padding-block: 40px 30px; background: linear-gradient(180deg, #F8EAE5, var(--marfil)); border-bottom: 1px solid var(--arena); }
+.lead { font-size: 18px; color: var(--suave); margin: 0; }
+nav.indice { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+nav.indice a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 6px 12px; background: var(--papel); border: 1px solid var(--arena); }
+section { padding-block: 34px 4px; scroll-margin-top: 10px; }
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 16px; }
+.cifra { background: var(--papel); border: 1px solid var(--arena); padding: 14px 16px; }
+.cifra b { display: block; font-family: "Cormorant Garamond", serif; font-size: 36px; line-height: 1; font-variant-numeric: lining-nums; }
+.cifra span { font-size: 14px; color: var(--suave); display: block; margin-top: 6px; }
+.cifra small { display: block; font-size: 12px; color: var(--cobre); margin-top: 6px; }
+.aviso { background: var(--lila); padding: 16px 20px; margin-top: 14px; }
+.aviso p { margin: 0 0 8px; } .aviso p:last-child { margin: 0; }
+.tabla { overflow-x: auto; background: var(--papel); border: 1px solid var(--arena); margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--arena); vertical-align: top; }
+thead th { font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--suave); background: #FBF1EC; }
+ul.lecc li, ol.preg li { margin-bottom: 8px; }
+.semana { border-top: 2px solid var(--arena); margin-top: 26px; }
+.fase { margin: 0; color: var(--cobre); font-weight: 700; font-size: 14px; }
+.pieza { background: var(--papel); border: 1px solid var(--arena); padding: 20px; margin-top: 18px; scroll-margin-top: 12px; }
+.pieza > header { display: flex; gap: 14px; align-items: flex-start; }
+.num { font-family: "Cormorant Garamond", serif; font-size: 36px; line-height: 1; color: var(--cobre); font-variant-numeric: lining-nums; min-width: 44px; }
+.meta { margin: 0 0 2px; font-size: 13px; font-weight: 800; color: var(--suave); text-transform: uppercase; letter-spacing: .06em; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.tag { font-size: 12.5px; font-weight: 700; padding: 3px 9px; background: #F6EEEA; color: var(--suave); }
+.tag.real { background: #E6F3EC; color: #1F6A43; } .tag.ia { background: #EFE6F7; color: #5B3D73; }
+.et-tofu { background: #FBEBDD !important; color: #7A4A20 !important; } .et-mofu { background: #F4EEF6 !important; color: #5B3D63 !important; } .et-bofu { background: #E6F3EC !important; color: #1F6A43 !important; }
+.porque { margin: 14px 0 0; font-size: 15px; color: var(--suave); }
+.conf { background: #FFF6E9; border-left: 4px solid #E3A456; padding: 10px 14px; margin-top: 12px; font-size: 14.5px; }
+.conf ul { margin: 4px 0 0; padding-left: 18px; }
+.medio { margin-top: 16px; }
+.tira { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.tira .mini { flex: none; width: min(62%, 250px); padding: 0; border: 0; background: none; cursor: zoom-in; scroll-snap-align: start; min-height: 0; }
+.tira.una .mini { width: min(100%, 360px); }
+.tira .mini img { width: 100%; height: auto; box-shadow: 0 10px 24px -16px rgba(44,34,36,.55); }
+.tira .mini:focus-visible { outline: 3px solid #D7986F; outline-offset: 3px; }
+.desl { font-size: 13px; color: var(--suave); margin: 2px 0 0; }
+.reel { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+.reel video, .reel img { width: min(100%, 270px); height: auto; background: #EFE6E2; }
+.nota { font-size: 14px; color: var(--suave); max-width: 46ch; margin: 0; }
+.acciones { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-sec { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; font-weight: 800; font-size: 14.5px; text-decoration: none; background: var(--oro); border: 1px solid #D7986F; color: var(--tinta); }
+details { margin-top: 12px; border-top: 1px solid var(--arena); padding-top: 10px; }
+summary { cursor: pointer; font-weight: 800; font-size: 15px; min-height: 32px; }
+pre { white-space: pre-wrap; font: 14.5px/1.55 Manrope, sans-serif; background: var(--marfil); padding: 12px 14px; margin: 10px 0; }
+.guion ol { margin: 8px 0 0; padding-left: 20px; } .guion li { margin-bottom: 4px; }
+fieldset.voto { border: 0; border-top: 1px solid var(--arena); margin: 14px 0 0; padding: 12px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
+legend { font-weight: 800; font-size: 15px; padding: 0; float: left; width: 100%; margin-bottom: 4px; }
+label { display: inline-flex; gap: 6px; align-items: center; min-height: 40px; cursor: pointer; font-weight: 600; }
+textarea { width: 100%; font: inherit; font-size: 15px; padding: 10px; border: 1px solid var(--arena); background: var(--marfil); color: var(--tinta); }
+button { font: inherit; font-weight: 800; font-size: 15px; min-height: 46px; padding: 10px 18px; border: 1px solid #D7986F; background: var(--oro); color: var(--tinta); cursor: pointer; }
+button.sec { background: #fff; border-color: #DFA392; font-weight: 700; min-height: 40px; font-size: 14px; }
+.enviar { position: sticky; bottom: 0; z-index: 5; background: rgba(253,248,246,.96); border-top: 1px solid var(--arena); padding-block: 12px calc(12px + env(safe-area-inset-bottom, 0px)); margin-top: 30px; }
+.enviar .ancho { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+#estado { font-size: 14px; color: var(--suave); }
+#salida { width: 100%; }
+footer { padding-block: 26px 40px; font-size: 13px; color: var(--suave); }
+ol.fuentes { font-size: 14px; padding-left: 20px; } ol.fuentes li { margin-bottom: 4px; }
+/* visor */
+#visor { position: fixed; inset: 0; z-index: 50; background: rgba(44,34,36,.94); display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px)); touch-action: pan-y; }
+#visor[hidden] { display: none; }
+#visor [hidden] { display: none !important; }
+#visor img { max-width: min(100%, 900px); max-height: calc(100vh - 140px); max-height: calc(100dvh - 140px); width: auto; height: auto; object-fit: contain; background: #fff; user-select: none; }
+#visor .barra { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 12px; color: #fff; }
+#visor .barra span { font-weight: 800; min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+#visor button, #visor a { min-height: 44px; min-width: 44px; padding: 8px 14px; font-weight: 800; font-size: 15px; border: 1px solid rgba(255,255,255,.4); background: rgba(255,255,255,.12); color: #fff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+#visor a.bajar { background: var(--oro); color: var(--tinta); border-color: #D7986F; }
+#visor .cerrar { position: absolute; top: calc(10px + env(safe-area-inset-top, 0px)); right: max(10px, env(safe-area-inset-right, 0px)); }
+@media (max-width: 520px) { .pieza { padding: 14px; } .tira .mini { width: 74%; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="ancho">
+  <p class="sobre">DSL International Orchids · Redes sociales</p>
+  <h1>Temporada de Valentine's 2027 · propuesta para aprobar</h1>
+  <p class="lead">Hno Daniel, aquí está el plan de redes del 21 de diciembre al 14 de febrero: qué publicar, cuándo y por qué, con cada pieza lista. Toque cualquier imagen para verla en grande y descárguela con el botón. Marque si la aprueba o qué cambiaría, y al final toque «Copiar mis respuestas» para enviárnoslas por WhatsApp. Nada se publica sin su aprobación.</p>
+  <nav class="indice" aria-label="Secciones"><a href="#investigacion">Lo que dice la investigación</a><a href="#embudo">El plan por etapas</a><a href="#competencia">La competencia</a><a href="#fechas">Fechas clave</a><a href="#calendario">Calendario</a><a href="#historias">Historias</a><a href="#preguntas">Preguntas</a></nav>
+</div></header>
+
+<main class="ancho">
+<section id="resumen">
+  <h2>En resumen</h2>
+  <div class="cifras">
+    <div class="cifra"><b>37</b><span>publicaciones en 8 semanas: 17 carruseles, 8 reels y 12 imágenes (115 láminas diseñadas)</span></div>
+    <div class="cifra"><b>4 a 6</b><span>publicaciones por semana, más en la semana del 14 de febrero</span><small>Buffer y Hootsuite</small></div>
+    <div class="cifra"><b>12 · 11 · 14</b><span>piezas para atraer, considerar y comprar</span></div>
+    <div class="cifra"><b>10 a 15</b><span>historias por semana para quienes ya nos siguen</span><small>Hootsuite y Socialinsider</small></div>
+  </div>
+</section>
+
+<section id="investigacion">
+  <h2>Cómo crecer en redes: lo que dice la investigación</h2>
+  <p>Revisamos estudios recientes (2025 y 2026) de Buffer, Hootsuite, Sprout Social, Socialinsider y Metricool, lo que ha dicho Instagram, y datos del mercado de San Valentín de la NRF y de la Society of American Florists. Las fuentes están al final.</p>
+  <div class="tabla"><table><thead><tr><th>Tema</th><th>Qué dicen los datos</th><th>Qué hacemos</th></tr></thead><tbody>
+  <tr><td>Frecuencia</td><td>Pasar de 1–2 a 3–5 publicaciones por semana es el salto que más hace crecer una cuenta; una semana sin publicar resta crecimiento (Buffer, 2,1 millones de publicaciones).</td><td>4 a 6 por semana, sin semanas vacías.</td></tr>
+  <tr><td>Formatos</td><td>Los reels llegan a más gente nueva; los carruseles tienen la mejor interacción y se guardan 9 veces más que una foto suelta; las fotos sueltas van en caída (Socialinsider, Buffer, Metricool).</td><td>Reels para atraer, carruseles para enseñar y convencer, imágenes solo para fechas y avisos.</td></tr>
+  <tr><td>Lo que premia Instagram</td><td>Tiempo de reproducción, «me gusta» y, sobre todo para llegar a gente nueva, que la gente lo envíe a otros (Adam Mosseri, jefe de Instagram).</td><td>Piezas que dan ganas de enviar: mitos, guías, regalos «para mandar como pista».</td></tr>
+  <tr><td>Horario</td><td>Mejores franjas: lunes a jueves entre las 12 y las 3 p. m. El domingo es el peor día (Sprout Social, Buffer, Hootsuite).</td><td>Casi todo de lunes a jueves, 12 a 3 p. m. hora de Miami.</td></tr>
+  <tr><td>Hashtags</td><td>Instagram permite máximo 5 y dice que no suben el alcance, solo indican el tema. Google ya muestra publicaciones de Instagram: pesa más el texto con palabras clave.</td><td>3 hashtags por publicación y textos con palabras como «orchids», «Valentine's gift», «florist».</td></tr>
+  <tr><td>Inteligencia artificial</td><td>Desde el 2 de diciembre de 2026 Instagram deja de recomendar las imágenes realistas hechas con IA que no llevan la etiqueta; la etiqueta en sí no baja el alcance.</td><td>Fotos reales de su producto y su finca. Las pocas escenas de regalo hechas con IA van marcadas y se publican con la etiqueta.</td></tr>
+  <tr><td>Cuándo compra la gente</td><td>El 41 % de quienes celebran planea comprar flores. El 29 % planea su compra en enero y el 42 % en la primera semana de febrero. El 33 % compra para amigos y el 21 % para compañeros de trabajo (NRF 2026).</td><td>Despertar interés en diciembre, vender a floristerías en enero y al público desde finales de enero, incluyendo amigos y oficina.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="embudo">
+  <h2>El plan por etapas</h2>
+  <div class="tabla"><table><thead><tr><th>Fase</th><th>Fechas</th><th>Objetivo</th><th>Qué publicamos</th></tr></thead><tbody>
+  <tr><td><span class="tag et-tofu">TOFU · Atraer</span></td><td>21 dic al 3 ene</td><td>Que gente nueva conozca DSL</td><td>La finca y el viaje Tailandia–Miami, mitos (orquídeas azules), «no otra rosa roja», colores, fiestas.</td></tr>
+  <tr><td><span class="tag et-mofu">MOFU · Considerar</span></td><td>4 al 24 ene</td><td>Que nos elijan: floristerías primero</td><td>Preventa para floristerías con fechas, catálogo con fotos reales, Dendrobium o Mokara, cuidados, ideas de regalo, restaurantes y hoteles, pieza en español para Puerto Rico.</td></tr>
+  <tr><td><span class="tag et-bofu">BOFU · Comprar</span></td><td>25 ene al 14 feb</td><td>Que escriban por WhatsApp y pidan</td><td>Cómo pedir en 3 pasos, guía de regalos, amigas (Galentine's), cuenta regresiva, entrega en la oficina el viernes 12, último día para pedir.</td></tr>
+  </tbody></table></div>
+  <p style="font-size:14.5px;color:var(--suave)">Las piezas para floristerías (BOFU para negocios) salen desde el 4 de enero, porque el florista hace su pre-orden un mes antes (Society of American Florists).</p>
+</section>
+
+<section id="competencia">
+  <h2>La competencia: qué les funciona</h2>
+  <div class="tabla"><table><thead><tr><th>Cuenta</th><th>Seguidores</th><th>Qué hace</th></tr></thead><tbody>
+  <tr><td>Farmgirl Flowers</td><td>522 mil</td><td>~6 publicaciones por semana. Producto reconocible y aviso de «se agota» en San Valentín.</td></tr>
+  <tr><td>Venus et Fleur</td><td>616 mil</td><td>Casi todo reels, con creadores. Manos en cuadro, fondo limpio, producto visible.</td></tr>
+  <tr><td>Bloom &amp; Wild</td><td>297 mil</td><td>Su San Valentín «sin rosas rojas» fue el mejor de su historia: el 58 % veía la rosa roja como un cliché.</td></tr>
+  <tr><td>The Bouqs</td><td>329 mil</td><td>Usa sus mejores reels como anuncios: costo por compra 28 % más bajo.</td></tr>
+  <tr><td>Jet Fresh Flowers (Doral)</td><td>51 mil</td><td>Importador como DSL: reels casi diarios para floristas.</td></tr>
+  <tr><td>Importadores de orquídea tailandesa en Miami</td><td>menos de 300</td><td>Cuentas abandonadas (la última publicación de una es de 2022). <b>El nicho está vacío: es una oportunidad.</b></td></tr>
+  </tbody></table></div>
+  <ul class="lecc">
+    <li><b>Ángulo de la temporada:</b> la orquídea como el regalo distinto a la rosa roja, que dura más.</li>
+    <li><b>Lo que nadie cuenta:</b> el viaje real desde la finca. Cerca del 90 % de las flores de San Valentín de EE. UU. entra por Miami.</li>
+    <li><b>La queja número uno del sector</b> es que lo que llega no se parece a la foto. Por eso mostramos fotos reales de su producto.</li>
+    <li><b>Dos líneas en la misma cuenta:</b> floristerías y negocios (preventa, fechas, catálogo) y regalo al público (ideas, cómo pedir).</li>
+  </ul>
+</section>
+
+<section id="fechas">
+  <h2>Fechas clave (propuestas: confírmelas)</h2>
+  <div class="tabla"><table><thead><tr><th>Fecha</th><th>Qué pasa</th></tr></thead><tbody>
+  <tr><td>Lunes 4 de enero</td><td>Abre la preventa para floristerías y diseñadores.</td></tr>
+  <tr><td>Viernes 15 de enero</td><td>Último día para fijar el precio de la preventa.</td></tr>
+  <tr><td>Viernes 22 de enero</td><td>Corte de la preventa para floristerías.</td></tr>
+  <tr><td>8 y 9 de febrero</td><td>Entrega a floristerías.</td></tr>
+  <tr><td>Jueves 11 de febrero</td><td>Último día para que el público pida.</td></tr>
+  <tr><td>Viernes 12 y sábado 13 de febrero</td><td>Entregas al público (el viernes 12 es el último día de oficina).</td></tr>
+  <tr><td>Domingo 14 de febrero</td><td>San Valentín. Coincide con el Super Bowl LXI.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="calendario">
+  <h2>Calendario</h2>
+  <div class="tabla"><table><thead><tr><th>Fecha</th><th>Publicación</th><th>Formato</th><th>Etapa</th></tr></thead><tbody><tr><td>Lun 21 dic</td><td><a href="#c01">Where do your orchids really come from?</a></td><td>Carrusel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mar 22 dic</td><td><a href="#r2">One orchid instead of a dozen roses</a></td><td>Reel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mié 23 dic</td><td><a href="#c02">Do blue orchids really exist?</a></td><td>Carrusel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Jue 24 dic</td><td><a href="#i01">Happy Holidays from our team in Thailand</a></td><td>Imagen</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Lun 28 dic</td><td><a href="#c03">Not another red rose: 5 reasons to give orchids</a></td><td>Carrusel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mar 29 dic</td><td><a href="#r1">Meet DSL International Orchids (con su voz)</a></td><td>Reel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mié 30 dic</td><td><a href="#c04">What does your orchid&#x27;s color say?</a></td><td>Carrusel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Jue 31 dic</td><td><a href="#i02">Happy New Year · Valentine&#x27;s pre-orders open January 4</a></td><td>Imagen</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Lun 4 ene</td><td><a href="#c05">Florists: Valentine&#x27;s 2027 pre-orders are open</a></td><td>Carrusel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mar 5 ene</td><td><a href="#r6">Florists: February 14 pre-orders are open (reel)</a></td><td>Reel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mié 6 ene</td><td><a href="#c06">4 Valentine&#x27;s gift ideas with orchids</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Jue 7 ene</td><td><a href="#r3">From the farm to Florida and Puerto Rico (con su voz)</a></td><td>Reel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Lun 11 ene</td><td><a href="#c07">Our Valentine&#x27;s 2027 orchid lineup</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Mar 12 ene</td><td><a href="#r4">Packed by hand in Thailand (reel)</a></td><td>Reel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mié 13 ene</td><td><a href="#i03">Florists: 2 days left to lock your Valentine&#x27;s price</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Jue 14 ene</td><td><a href="#c08">Dendrobium or Mokara: which one for Valentine&#x27;s?</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Lun 18 ene</td><td><a href="#c09">Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Mar 19 ene</td><td><a href="#r5">Every color of love (reel)</a></td><td>Reel</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Mié 20 ene</td><td><a href="#c10">3 mistakes that ruin cut orchids</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Jue 21 ene</td><td><a href="#i04">Last call, florists: pre-order cut-off tomorrow</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Vie 22 ene</td><td><a href="#c11">Puerto Rico: orquídeas frescas para San Valentín (en español)</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Lun 25 ene</td><td><a href="#c12">How to order your Valentine&#x27;s orchids in 3 steps</a></td><td>Carrusel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mar 26 ene</td><td><a href="#c13">Valentine&#x27;s is for friends too</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Mié 27 ene</td><td><a href="#i05">One orchid. Zero clichés.</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Jue 28 ene</td><td><a href="#c14">Gift guide: which orchid for whom?</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Vie 29 ene</td><td><a href="#r8">Order your orchids in 3 steps (reel)</a></td><td>Reel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Lun 1 feb</td><td><a href="#i06">13 days to Valentine&#x27;s</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mar 2 feb</td><td><a href="#c15">The orchid lei: the gift no one expects</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Mié 3 feb</td><td><a href="#c16">Valentine&#x27;s dinner at home, with orchids</a></td><td>Carrusel</td><td><span class="tag et-mofu">MOFU</span></td></tr><tr><td>Jue 4 feb</td><td><a href="#r7">February 14 is a Sunday: order by Thursday (reel)</a></td><td>Reel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Vie 5 feb</td><td><a href="#i07">Office surprise: deliver on Friday, Feb 12</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Lun 8 feb</td><td><a href="#i08">3 days left to order</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mar 9 feb</td><td><a href="#c17">Make your Valentine&#x27;s orchids last 2 weeks</a></td><td>Carrusel</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Mié 10 feb</td><td><a href="#i09">Galentine&#x27;s is Saturday: send orchids to your friends</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Jue 11 feb</td><td><a href="#i10">Today is the last day to order</a></td><td>Imagen</td><td><span class="tag et-bofu">BOFU</span></td></tr><tr><td>Vie 12 feb</td><td><a href="#i11">Valentine&#x27;s deliveries are on their way</a></td><td>Imagen</td><td><span class="tag et-tofu">TOFU</span></td></tr><tr><td>Dom 14 feb</td><td><a href="#i12">Happy Valentine&#x27;s Day from the DSL family</a></td><td>Imagen</td><td><span class="tag et-tofu">TOFU</span></td></tr></tbody></table></div>
+  <div class="aviso"><p>Cada pieza sale en Instagram y Facebook, y los reels también en TikTok y YouTube Shorts. Los carruseles también se pueden subir a TikTok como fotos. Las piezas con escenas de IA se publican con la etiqueta de IA de Instagram.</p>
+  <p style="font-size:14px;color:var(--suave)">En los videos se dice «love and friendship», como usted pidió. En los carruseles e imágenes usamos «Valentine's Day», que es como lo busca la gente en EE. UU.</p></div>
+  <section class="semana" id="s-2026-12-21"><h2>Semana del 21 dic al 27 dic</h2><p class="fase">Fase: Atraer · 4 publicaciones</p><article class="pieza" id="c01" data-id="c01" data-titulo="Lun 21 dic · Where do your orchids really come from?">
+<header><div class="num">01</div><div>
+<p class="meta">Lun 21 dic · 3:00 p. m. (hora de Miami)</p>
+<h3>Where do your orchids really come from?</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Carrusel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Abre la temporada mostrando lo que ninguna cuenta del nicho muestra: el viaje real desde la finca en Tailandia hasta Florida. Genera confianza y curiosidad para seguir la cuenta.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c01" data-i="0" aria-label="Ver lámina 1 de 7 en grande"><img src="mini/c01-01.jpg" alt="Lámina 1 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="1" aria-label="Ver lámina 2 de 7 en grande"><img src="mini/c01-02.jpg" alt="Lámina 2 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="2" aria-label="Ver lámina 3 de 7 en grande"><img src="mini/c01-03.jpg" alt="Lámina 3 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="3" aria-label="Ver lámina 4 de 7 en grande"><img src="mini/c01-04.jpg" alt="Lámina 4 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="4" aria-label="Ver lámina 5 de 7 en grande"><img src="mini/c01-05.jpg" alt="Lámina 5 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="5" aria-label="Ver lámina 6 de 7 en grande"><img src="mini/c01-06.jpg" alt="Lámina 6 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c01" data-i="6" aria-label="Ver lámina 7 de 7 en grande"><img src="mini/c01-07.jpg" alt="Lámina 7 de Where do your orchids really come from?" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c01.zip" download>Descargar las 7 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Where do your orchids really come from? 🌿 Ours start in greenhouses in Thailand, where they&#x27;re cut by hand, graded, sleeved and boxed before flying to Miami.
+
+Swipe to see the journey, then follow us for more from the farm. Florists, designers and gift lovers in Florida and Puerto Rico: this season, your orchids come straight from the source.
+
+#orchids #cutflowers #miamiflorist</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c01" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c01" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c01" value="No publicar"> No publicar</label>
+<textarea name="c-c01" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r2" data-id="r2" data-titulo="Mar 22 dic · One orchid instead of a dozen roses">
+<header><div class="num">02</div><div>
+<p class="meta">Mar 22 dic · 1:00 p. m. (hora de Miami)</p>
+<h3>One orchid instead of a dozen roses</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Reel</span><span class="tag">Público</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Reel de alcance: llega a gente que no sigue la cuenta. Solo tomas reales de la finca, textos y música. Ya está hecho.</p>
+
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r2.jpg" width="270" height="480"><source src="video/dsl-r2.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>One orchid</li><li>instead of a dozen roses</li><li>Cut fresh in Thailand</li><li>Packed with care</li><li>In the color of your love</li><li>For love and friendship, give orchids</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r2.mp4" download="dsl-r2.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>One orchid instead of a dozen roses. 💗 Cut fresh in Thailand, packed with care, in the color of your love.
+
+This season of love and friendship, give orchids. Message us on WhatsApp +1 305 240 8717.
+
+#orchids #valentinesday #giftideas</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r2" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r2" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r2" value="No publicar"> No publicar</label>
+<textarea name="c-r2" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c02" data-id="c02" data-titulo="Mié 23 dic · Do blue orchids really exist?">
+<header><div class="num">03</div><div>
+<p class="meta">Mié 23 dic · 12:00 p. m. (hora de Miami)</p>
+<h3>Do blue orchids really exist?</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Carrusel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Curiosidad que la gente comparte («envíaselo a quien cree que son naturales»). Los envíos son la señal que más pesa para llegar a gente nueva, según Instagram.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c02" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c02-01.jpg" alt="Lámina 1 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c02" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c02-02.jpg" alt="Lámina 2 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c02" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c02-03.jpg" alt="Lámina 3 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c02" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c02-04.jpg" alt="Lámina 4 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c02" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c02-05.jpg" alt="Lámina 5 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c02" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c02-06.jpg" alt="Lámina 6 de Do blue orchids really exist?" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c02.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Do blue orchids really exist? Short answer: yes and no. 💙
+
+The electric blue you see at weddings is usually a white Dendrobium dyed through its stem. Vanda, on the other hand, comes in blue-violet by nature. Swipe to see both.
+
+Send this to someone who still thinks they&#x27;re natural.
+
+#orchids #blueorchids #dendrobium</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c02" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c02" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c02" value="No publicar"> No publicar</label>
+<textarea name="c-c02" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i01" data-id="i01" data-titulo="Jue 24 dic · Happy Holidays from our team in Thailand">
+<header><div class="num">04</div><div>
+<p class="meta">Jue 24 dic · 12:00 p. m. (hora de Miami)</p>
+<h3>Happy Holidays from our team in Thailand</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Imagen</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Saludo de fiestas con la foto real del equipo de la finca. Humaniza la marca y anuncia lo que viene.</p>
+
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i01" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i01-01.jpg" alt="Lámina 1 de Happy Holidays from our team in Thailand" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i01-01.jpg" download="dsl-i01-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Happy Holidays from DSL International Orchids and our team in Thailand. 🎄 Thank you for a beautiful year.
+
+Next stop: Valentine&#x27;s Day, with fresh orchids for every kind of love.
+
+#happyholidays #orchids #familybusiness</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i01" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i01" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i01" value="No publicar"> No publicar</label>
+<textarea name="c-i01" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2026-12-28"><h2>Semana del 28 dic al 3 ene</h2><p class="fase">Fase: Atraer · 4 publicaciones</p><article class="pieza" id="c03" data-id="c03" data-titulo="Lun 28 dic · Not another red rose: 5 reasons to give orchids">
+<header><div class="num">05</div><div>
+<p class="meta">Lun 28 dic · 3:00 p. m. (hora de Miami)</p>
+<h3>Not another red rose: 5 reasons to give orchids</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> El ángulo que mejor le funcionó a Bloom &amp; Wild: el 58 % de su público veía la rosa roja como un cliché y su San Valentín sin rosas fue el mejor de su historia. La orquídea es la alternativa.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c03" data-i="0" aria-label="Ver lámina 1 de 7 en grande"><img src="mini/c03-01.jpg" alt="Lámina 1 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="1" aria-label="Ver lámina 2 de 7 en grande"><img src="mini/c03-02.jpg" alt="Lámina 2 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="2" aria-label="Ver lámina 3 de 7 en grande"><img src="mini/c03-03.jpg" alt="Lámina 3 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="3" aria-label="Ver lámina 4 de 7 en grande"><img src="mini/c03-04.jpg" alt="Lámina 4 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="4" aria-label="Ver lámina 5 de 7 en grande"><img src="mini/c03-05.jpg" alt="Lámina 5 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="5" aria-label="Ver lámina 6 de 7 en grande"><img src="mini/c03-06.jpg" alt="Lámina 6 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c03" data-i="6" aria-label="Ver lámina 7 de 7 en grande"><img src="mini/c03-07.jpg" alt="Lámina 7 de Not another red rose: 5 reasons to give orchids" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c03.zip" download>Descargar las 7 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Not another red rose. 🌹➡️🌸 Here are 5 reasons to give orchids this Valentine&#x27;s Day: they last, they surprise, and there&#x27;s a color for every kind of love.
+
+Save this for February, and message us when you&#x27;re ready: WhatsApp +1 305 240 8717
+
+#valentinesday #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c03" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c03" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c03" value="No publicar"> No publicar</label>
+<textarea name="c-c03" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r1" data-id="r1" data-titulo="Mar 29 dic · Meet DSL International Orchids (con su voz)">
+<header><div class="num">06</div><div>
+<p class="meta">Mar 29 dic · 1:00 p. m. (hora de Miami)</p>
+<h3>Meet DSL International Orchids (con su voz)</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Reel</span><span class="tag">Todos</span><span class="tag ia">Video real · voz hecha con IA (se publica con la etiqueta de IA)</span></div></div></header>
+<p class="porque"><b>Por qué:</b> La gente compra con más confianza cuando ve a la persona detrás de la marca. Tomas reales de la finca con su voz.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Voz hecha con IA: se publica solo si usted la aprueba (si no, se usa su grabación)</li></ul></div>
+<div class="medio"><div class="reel"><img src="mini/r1.jpg" alt="Cuadro del reel Meet DSL International Orchids (con su voz)" loading="lazy" width="270" height="480"><p class="nota">Este reel lleva su voz hecha con IA. Por privacidad no se sube a esta página: se lo enviamos por WhatsApp. Si prefiere, graba usted este texto y lo cambiamos.</p></div><details class="guion"><summary>Lo que dice su voz del reel</summary><ol><li>Hi, I&#x27;m Daniel Mejía, from DSL International Orchids.</li><li>We are a family business.</li><li>We bring fresh cut orchids from Thailand to Florida and Puerto Rico.</li><li>Orchids in many colors, for every kind of love.</li><li>This season of love and friendship, let us be part of your gift.</li><li>Message us on WhatsApp.</li></ol></details></div>
+<div class="acciones"></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Meet DSL International Orchids: a family business bringing fresh cut orchids from Thailand to Florida and Puerto Rico. 🌸
+
+This season of love and friendship, let us be part of your gift. WhatsApp +1 305 240 8717
+
+#orchids #familybusiness #miami</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r1" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r1" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r1" value="No publicar"> No publicar</label>
+<textarea name="c-r1" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c04" data-id="c04" data-titulo="Mié 30 dic · What does your orchid&#x27;s color say?">
+<header><div class="num">07</div><div>
+<p class="meta">Mié 30 dic · 12:00 p. m. (hora de Miami)</p>
+<h3>What does your orchid&#x27;s color say?</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Pide comentar qué color regalaría: los comentarios y el tiempo en el carrusel ayudan a que Instagram lo muestre más. Todo con fotos reales del catálogo.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c04" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c04-01.jpg" alt="Lámina 1 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c04" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c04-02.jpg" alt="Lámina 2 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c04" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c04-03.jpg" alt="Lámina 3 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c04" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c04-04.jpg" alt="Lámina 4 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c04" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c04-05.jpg" alt="Lámina 5 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c04" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c04-06.jpg" alt="Lámina 6 de What does your orchid&#x27;s color say?" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c04.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>What does your orchid&#x27;s color say? 💬 Red for passion, pink for tenderness, white for pure love, purple for admiration.
+
+Which one would you give this Valentine&#x27;s Day? Tell us in the comments.
+
+#orchids #valentinesday #flowermeaning</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c04" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c04" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c04" value="No publicar"> No publicar</label>
+<textarea name="c-c04" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i02" data-id="i02" data-titulo="Jue 31 dic · Happy New Year · Valentine&#x27;s pre-orders open January 4">
+<header><div class="num">08</div><div>
+<p class="meta">Jue 31 dic · 12:00 p. m. (hora de Miami)</p>
+<h3>Happy New Year · Valentine&#x27;s pre-orders open January 4</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Imagen</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Saludo de Año Nuevo que deja anunciada la apertura de la preventa. El 29 % de quienes celebran San Valentín planea su compra en enero (NRF 2026).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i02" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i02-01.jpg" alt="Lámina 1 de Happy New Year · Valentine&#x27;s pre-orders open January 4" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i02-01.jpg" download="dsl-i02-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Happy New Year from DSL International Orchids! ✨ 2027 starts in full bloom.
+
+Florists and designers: Valentine&#x27;s pre-orders open Monday, January 4. Message us on WhatsApp +1 305 240 8717 and we&#x27;ll send you the list first.
+
+#happynewyear #orchids #florist</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i02" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i02" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i02" value="No publicar"> No publicar</label>
+<textarea name="c-i02" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-01-04"><h2>Semana del 4 ene al 10 ene</h2><p class="fase">Fase: Considerar · preventa para floristerías · 4 publicaciones</p><article class="pieza" id="c05" data-id="c05" data-titulo="Lun 4 ene · Florists: Valentine&#x27;s 2027 pre-orders are open">
+<header><div class="num">09</div><div>
+<p class="meta">Lun 4 ene · 3:00 p. m. (hora de Miami)</p>
+<h3>Florists: Valentine&#x27;s 2027 pre-orders are open</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Carrusel</span><span class="tag">Floristerías y negocios</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Para floristerías y diseñadores. Según la SAF, el florista hace su pre-orden un mes antes, y lo que más valora de un proveedor es la calidad y que le digan la verdad sobre disponibilidad. Fechas claras y un solo llamado.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c05" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c05-01.jpg" alt="Lámina 1 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c05" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c05-02.jpg" alt="Lámina 2 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c05" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c05-03.jpg" alt="Lámina 3 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c05" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c05-04.jpg" alt="Lámina 4 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c05" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c05-05.jpg" alt="Lámina 5 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c05" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c05-06.jpg" alt="Lámina 6 de Florists: Valentine&#x27;s 2027 pre-orders are open" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c05.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Florists and designers: Valentine&#x27;s 2027 pre-orders are open. 🌸 Dendrobium and Mokara in reds, pinks, whites and purples, dyed colors, loose blooms and leis, straight from our grower in Thailand.
+
+Pre-order by January 15 to lock your price. Final cut-off: January 22. Send us varieties, quantities and delivery date on WhatsApp +1 305 240 8717
+
+#wholesaleflowers #florist #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c05" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c05" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c05" value="No publicar"> No publicar</label>
+<textarea name="c-c05" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r6" data-id="r6" data-titulo="Mar 5 ene · Florists: February 14 pre-orders are open (reel)">
+<header><div class="num">10</div><div>
+<p class="meta">Mar 5 ene · 1:00 p. m. (hora de Miami)</p>
+<h3>Florists: February 14 pre-orders are open (reel)</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Reel</span><span class="tag">Floristerías y negocios</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> La versión en video de la preventa para floristerías, para llegar a floristas que todavía no siguen la cuenta. Tomas reales de producto y empaque. En el video se dice «February 14», no «Valentine&#x27;s», como usted pidió para los videos.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r6.jpg" width="270" height="480"><source src="video/dsl-r6.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>Florists: February 14 starts now</li><li>Reds, pinks and whites</li><li>Dyed colors for any event</li><li>Graded and packed in Thailand</li><li>Lock your price by January 15</li><li>Final cut‑off: January 22</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r6.mp4" download="dsl-r6.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Florists: February 14 pre-orders are open. 🌸 Reds, pinks, whites and dyed colors, straight from our grower in Thailand.
+
+Lock your price by January 15. Final cut-off January 22. WhatsApp +1 305 240 8717
+
+#wholesaleflowers #florist #miamiflorist</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r6" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r6" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r6" value="No publicar"> No publicar</label>
+<textarea name="c-r6" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c06" data-id="c06" data-titulo="Mié 6 ene · 4 Valentine&#x27;s gift ideas with orchids">
+<header><div class="num">11</div><div>
+<p class="meta">Mié 6 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>4 Valentine&#x27;s gift ideas with orchids</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Ideas de regalo que la gente guarda. Las escenas de regalo están hechas con IA y van marcadas; la flor de DSL aparece en foto real al final.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c06" data-i="0" aria-label="Ver lámina 1 de 7 en grande"><img src="mini/c06-01.jpg" alt="Lámina 1 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="1" aria-label="Ver lámina 2 de 7 en grande"><img src="mini/c06-02.jpg" alt="Lámina 2 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="2" aria-label="Ver lámina 3 de 7 en grande"><img src="mini/c06-03.jpg" alt="Lámina 3 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="3" aria-label="Ver lámina 4 de 7 en grande"><img src="mini/c06-04.jpg" alt="Lámina 4 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="4" aria-label="Ver lámina 5 de 7 en grande"><img src="mini/c06-05.jpg" alt="Lámina 5 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="5" aria-label="Ver lámina 6 de 7 en grande"><img src="mini/c06-06.jpg" alt="Lámina 6 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c06" data-i="6" aria-label="Ver lámina 7 de 7 en grande"><img src="mini/c06-07.jpg" alt="Lámina 7 de 4 Valentine&#x27;s gift ideas with orchids" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c06.zip" download>Descargar las 7 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>4 Valentine&#x27;s gift ideas with orchids 🎁 A single stem in a box, a hand-tied bouquet, loose blooms for dinner at home, or a lei.
+
+Save this post, and message us to reserve yours: WhatsApp +1 305 240 8717
+
+#valentinesgift #giftideas #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c06" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c06" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c06" value="No publicar"> No publicar</label>
+<textarea name="c-c06" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r3" data-id="r3" data-titulo="Jue 7 ene · From the farm to Florida and Puerto Rico (con su voz)">
+<header><div class="num">12</div><div>
+<p class="meta">Jue 7 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>From the farm to Florida and Puerto Rico (con su voz)</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Reel</span><span class="tag">Todos</span><span class="tag ia">Video real · voz hecha con IA (se publica con la etiqueta de IA)</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Cuenta cómo llega una orquídea: finca, corte, empaque, vuelo. Da confianza antes de pedir. Tomas reales con su voz.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Voz hecha con IA: se publica solo si usted la aprueba (si no, se usa su grabación)</li></ul></div>
+<div class="medio"><div class="reel"><img src="mini/r3.jpg" alt="Cuadro del reel From the farm to Florida and Puerto Rico (con su voz)" loading="lazy" width="270" height="480"><p class="nota">Este reel lleva su voz hecha con IA. Por privacidad no se sube a esta página: se lo enviamos por WhatsApp. Si prefiere, graba usted este texto y lo cambiamos.</p></div><details class="guion"><summary>Lo que dice su voz del reel</summary><ol><li>This is how an orchid gets to you.</li><li>It&#x27;s grown at the farm, in Thailand.</li><li>It&#x27;s cut, graded, and packed with care.</li><li>Then it flies to Miami.</li><li>For the week of love and friendship, in February, we schedule several flights, so your flowers arrive fresh.</li><li>Place your order early, on WhatsApp.</li></ol></details></div>
+<div class="acciones"></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>This is how an orchid gets to you: grown in Thailand, cut, graded and packed with care, then flown to Miami. 🌿✈️
+
+For the week of love and friendship we schedule several flights, so your flowers arrive fresh. Order early on WhatsApp +1 305 240 8717
+
+#orchids #behindthescenes #cutflowers</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r3" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r3" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r3" value="No publicar"> No publicar</label>
+<textarea name="c-r3" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-01-11"><h2>Semana del 11 ene al 17 ene</h2><p class="fase">Fase: Considerar · preventa para floristerías · 4 publicaciones</p><article class="pieza" id="c07" data-id="c07" data-titulo="Lun 11 ene · Our Valentine&#x27;s 2027 orchid lineup">
+<header><div class="num">13</div><div>
+<p class="meta">Lun 11 ene · 3:00 p. m. (hora de Miami)</p>
+<h3>Our Valentine&#x27;s 2027 orchid lineup</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> El catálogo de la temporada con fotos reales: lo que ve el cliente es lo que llega. La queja número uno del sector es que lo que llega no se parece a la foto.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c07" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c07-01.jpg" alt="Lámina 1 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c07" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c07-02.jpg" alt="Lámina 2 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c07" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c07-03.jpg" alt="Lámina 3 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c07" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c07-04.jpg" alt="Lámina 4 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c07" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c07-05.jpg" alt="Lámina 5 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c07" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c07-06.jpg" alt="Lámina 6 de Our Valentine&#x27;s 2027 orchid lineup" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c07.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Our Valentine&#x27;s 2027 lineup 🌸 Reds, pinks, whites and something different, all with real photos of our product.
+
+Ask for availability and prices on WhatsApp +1 305 240 8717
+
+#orchids #valentinesday #wholesaleflowers</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c07" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c07" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c07" value="No publicar"> No publicar</label>
+<textarea name="c-c07" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r4" data-id="r4" data-titulo="Mar 12 ene · Packed by hand in Thailand (reel)">
+<header><div class="num">14</div><div>
+<p class="meta">Mar 12 ene · 1:00 p. m. (hora de Miami)</p>
+<h3>Packed by hand in Thailand (reel)</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Reel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Detrás de cámaras del empaque, el contenido que nadie del nicho muestra. Reel corto de alcance con tomas reales, textos y música.</p>
+
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r4.jpg" width="270" height="480"><source src="video/dsl-r4.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>POV: the orchids you&#x27;ll give this season</li><li>Cut by hand in Thailand</li><li>Graded stem by stem</li><li>Sleeved one by one</li><li>Layered in boxes for the flight</li><li>Fresh for Florida &amp; Puerto Rico</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r4.mp4" download="dsl-r4.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>POV: the orchids you&#x27;ll give this season, packed by hand in Thailand. 🌸 Cut, graded, sleeved one by one and boxed for the flight to Miami.
+
+Florists, designers and gift lovers: WhatsApp +1 305 240 8717
+
+#orchids #behindthescenes #satisfying</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r4" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r4" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r4" value="No publicar"> No publicar</label>
+<textarea name="c-r4" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i03" data-id="i03" data-titulo="Mié 13 ene · Florists: 2 days left to lock your Valentine&#x27;s price">
+<header><div class="num">15</div><div>
+<p class="meta">Mié 13 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Florists: 2 days left to lock your Valentine&#x27;s price</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Floristerías y negocios</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Recordatorio con fecha límite para floristerías. La urgencia es real (la fecha la pone usted), no inventada.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i03" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i03-01.jpg" alt="Lámina 1 de Florists: 2 days left to lock your Valentine&#x27;s price" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i03-01.jpg" download="dsl-i03-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Florists: 2 days left to lock your Valentine&#x27;s price. ⏳ Pre-order by Friday, January 15.
+
+Send us varieties, quantities and delivery date on WhatsApp +1 305 240 8717
+
+#florist #wholesaleflowers #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i03" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i03" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i03" value="No publicar"> No publicar</label>
+<textarea name="c-i03" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c08" data-id="c08" data-titulo="Jue 14 ene · Dendrobium or Mokara: which one for Valentine&#x27;s?">
+<header><div class="num">16</div><div>
+<p class="meta">Jue 14 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Dendrobium or Mokara: which one for Valentine&#x27;s?</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Contenido para elegir: enseña y ayuda a decidir. Datos con fuente solo para Dendrobium; de Mokara no damos cifra porque los estudios no coinciden.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c08" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c08-01.jpg" alt="Lámina 1 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c08" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c08-02.jpg" alt="Lámina 2 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c08" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c08-03.jpg" alt="Lámina 3 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c08" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c08-04.jpg" alt="Lámina 4 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c08" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c08-05.jpg" alt="Lámina 5 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c08" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c08-06.jpg" alt="Lámina 6 de Dendrobium or Mokara: which one for Valentine&#x27;s?" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c08.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Dendrobium or Mokara: which orchid is right for your Valentine&#x27;s? 🌸
+
+Dendrobium: long sprays of many blooms, the widest range of colors, and more than 14 days in the vase with proper care*. Mokara: bold, star-shaped blooms in vivid reds, oranges and pinks.
+
+Save this guide, and ask us on WhatsApp +1 305 240 8717
+
+*Floralife care guide for Dendrobium.
+
+#orchids #dendrobium #mokara</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c08" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c08" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c08" value="No publicar"> No publicar</label>
+<textarea name="c-c08" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-01-18"><h2>Semana del 18 ene al 24 ene</h2><p class="fase">Fase: Considerar · preventa para floristerías · 5 publicaciones</p><article class="pieza" id="c09" data-id="c09" data-titulo="Lun 18 ene · Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph">
+<header><div class="num">17</div><div>
+<p class="meta">Lun 18 ene · 3:00 p. m. (hora de Miami)</p>
+<h3>Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Floristerías y negocios</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Para restaurantes y hoteles. En 2027 San Valentín cae domingo y coincide con el Super Bowl, así que la celebración se reparte en viernes, sábado y domingo: tres noches para decorar.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c09" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c09-01.jpg" alt="Lámina 1 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c09" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c09-02.jpg" alt="Lámina 2 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c09" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c09-03.jpg" alt="Lámina 3 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c09" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c09-04.jpg" alt="Lámina 4 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c09" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c09-05.jpg" alt="Lámina 5 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c09" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c09-06.jpg" alt="Lámina 6 de Restaurants &amp; hotels: a Valentine&#x27;s weekend people photograph" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c09.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Restaurants and hotels: Valentine&#x27;s Day falls on Sunday, February 14, Super Bowl Sunday. That means three nights to celebrate: Friday, Saturday and Sunday. 🍷
+
+Make them unforgettable with orchids: loose blooms for tables and bars, stems for lobbies and leis for themed nights. Reserve early on WhatsApp +1 305 240 8717
+
+#restaurantdecor #hotelflowers #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c09" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c09" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c09" value="No publicar"> No publicar</label>
+<textarea name="c-c09" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r5" data-id="r5" data-titulo="Mar 19 ene · Every color of love (reel)">
+<header><div class="num">18</div><div>
+<p class="meta">Mar 19 ene · 1:00 p. m. (hora de Miami)</p>
+<h3>Every color of love (reel)</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Reel</span><span class="tag">Público</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Reel de colores, muy visual y fácil de compartir. Tomas reales de producto.</p>
+
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r5.jpg" width="270" height="480"><source src="video/dsl-r5.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>Every color of love</li><li>Red, for passion</li><li>Pink, for tenderness</li><li>White, for pure love</li><li>Purple, for admiration</li><li>Which one is yours?</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r5.mp4" download="dsl-r5.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Every color of love. ❤️💗🤍💜 Red for passion, pink for tenderness, white for pure love, purple for admiration.
+
+Which one is yours? Tell us in the comments, or order on WhatsApp +1 305 240 8717
+
+#orchids #valentinesday #flowers</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r5" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r5" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r5" value="No publicar"> No publicar</label>
+<textarea name="c-r5" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c10" data-id="c10" data-titulo="Mié 20 ene · 3 mistakes that ruin cut orchids">
+<header><div class="num">19</div><div>
+<p class="meta">Mié 20 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>3 mistakes that ruin cut orchids</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Guía práctica que la gente guarda y reenvía. Datos de Floralife y de la Society of American Florists.</p>
+
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c10" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c10-01.jpg" alt="Lámina 1 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c10" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c10-02.jpg" alt="Lámina 2 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c10" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c10-03.jpg" alt="Lámina 3 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c10" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c10-04.jpg" alt="Lámina 4 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c10" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c10-05.jpg" alt="Lámina 5 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c10" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c10-06.jpg" alt="Lámina 6 de 3 mistakes that ruin cut orchids" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c10.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>3 mistakes that ruin cut orchids (and how to avoid them). 🌸
+
+1. Storing them too cold: keep them between 55 and 65 °F.
+2. Leaving them near ripe fruit.
+3. Skipping the fresh cut and clean water.
+
+Save this guide and send it to whoever receives your flowers.
+
+Sources: Floralife care guide and Society of American Florists.
+
+#orchids #flowercare #florist</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c10" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c10" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c10" value="No publicar"> No publicar</label>
+<textarea name="c-c10" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i04" data-id="i04" data-titulo="Jue 21 ene · Last call, florists: pre-order cut-off tomorrow">
+<header><div class="num">20</div><div>
+<p class="meta">Jue 21 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Last call, florists: pre-order cut-off tomorrow</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Floristerías y negocios</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Último aviso a floristerías antes del corte.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Fechas para floristerías: precio fijo hasta el 15 de enero, corte el 22 de enero, entrega 8 y 9 de febrero (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i04" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i04-01.jpg" alt="Lámina 1 de Last call, florists: pre-order cut-off tomorrow" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i04-01.jpg" download="dsl-i04-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Last call, florists: our Valentine&#x27;s pre-order cut-off is tomorrow, Friday, January 22. ⏳
+
+Send us varieties, quantities and delivery date today on WhatsApp +1 305 240 8717
+
+#florist #wholesaleflowers #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i04" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i04" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i04" value="No publicar"> No publicar</label>
+<textarea name="c-i04" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c11" data-id="c11" data-titulo="Vie 22 ene · Puerto Rico: orquídeas frescas para San Valentín (en español)">
+<header><div class="num">21</div><div>
+<p class="meta">Vie 22 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Puerto Rico: orquídeas frescas para San Valentín (en español)</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Puerto Rico</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> En Puerto Rico el 94,5 % habla español en casa. Una pieza en su idioma para floristerías, negocios y clientes de la isla.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c11" data-i="0" aria-label="Ver lámina 1 de 5 en grande"><img src="mini/c11-01.jpg" alt="Lámina 1 de Puerto Rico: orquídeas frescas para San Valentín (en español)" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c11" data-i="1" aria-label="Ver lámina 2 de 5 en grande"><img src="mini/c11-02.jpg" alt="Lámina 2 de Puerto Rico: orquídeas frescas para San Valentín (en español)" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c11" data-i="2" aria-label="Ver lámina 3 de 5 en grande"><img src="mini/c11-03.jpg" alt="Lámina 3 de Puerto Rico: orquídeas frescas para San Valentín (en español)" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c11" data-i="3" aria-label="Ver lámina 4 de 5 en grande"><img src="mini/c11-04.jpg" alt="Lámina 4 de Puerto Rico: orquídeas frescas para San Valentín (en español)" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c11" data-i="4" aria-label="Ver lámina 5 de 5 en grande"><img src="mini/c11-05.jpg" alt="Lámina 5 de Puerto Rico: orquídeas frescas para San Valentín (en español)" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c11.zip" download>Descargar las 5 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Puerto Rico: orquídeas frescas para San Valentín 🌸 Directo de nuestra finca en Tailandia, en rojos, rosados, blancos y morados.
+
+Para floristerías, hoteles, restaurantes y regalos. Escríbenos por WhatsApp: +1 305 240 8717
+
+#puertorico #sanvalentin #orquideas</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c11" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c11" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c11" value="No publicar"> No publicar</label>
+<textarea name="c-c11" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-01-25"><h2>Semana del 25 ene al 31 ene</h2><p class="fase">Fase: Comprar · 5 publicaciones</p><article class="pieza" id="c12" data-id="c12" data-titulo="Lun 25 ene · How to order your Valentine&#x27;s orchids in 3 steps">
+<header><div class="num">22</div><div>
+<p class="meta">Lun 25 ene · 3:00 p. m. (hora de Miami)</p>
+<h3>How to order your Valentine&#x27;s orchids in 3 steps</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> El paso a paso para pedir, sin web: todo por WhatsApp. Klaviyo marca que el impulso de compra sube unas tres semanas antes de la fecha.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c12" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c12-01.jpg" alt="Lámina 1 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c12" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c12-02.jpg" alt="Lámina 2 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c12" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c12-03.jpg" alt="Lámina 3 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c12" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c12-04.jpg" alt="Lámina 4 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c12" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c12-05.jpg" alt="Lámina 5 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c12" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c12-06.jpg" alt="Lámina 6 de How to order your Valentine&#x27;s orchids in 3 steps" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c12.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>How to order your Valentine&#x27;s orchids in 3 easy steps 💌
+
+1. Choose your color and style.
+2. Message us on WhatsApp with the delivery date and address.
+3. We confirm price and delivery before you pay.
+
+Order by Thursday, February 11 for delivery on Friday 12 or Saturday 13. WhatsApp +1 305 240 8717
+
+#valentinesday #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c12" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c12" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c12" value="No publicar"> No publicar</label>
+<textarea name="c-c12" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c13" data-id="c13" data-titulo="Mar 26 ene · Valentine&#x27;s is for friends too">
+<header><div class="num">23</div><div>
+<p class="meta">Mar 26 ene · 1:00 p. m. (hora de Miami)</p>
+<h3>Valentine&#x27;s is for friends too</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Amor y amistad: el 33 % de quienes celebran compra para amigos y el 21 % para compañeros de trabajo (NRF 2026). TikTok recomienda #GalentinesDay.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c13" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c13-01.jpg" alt="Lámina 1 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c13" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c13-02.jpg" alt="Lámina 2 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c13" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c13-03.jpg" alt="Lámina 3 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c13" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c13-04.jpg" alt="Lámina 4 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c13" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c13-05.jpg" alt="Lámina 5 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c13" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c13-06.jpg" alt="Lámina 6 de Valentine&#x27;s is for friends too" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c13.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Valentine&#x27;s Day is for friends too. 💗 An orchid for your best friend, your mom, your team, or yourself.
+
+Galentine&#x27;s Day is Saturday, February 13. Tag the friend who deserves orchids, and order on WhatsApp +1 305 240 8717
+
+#galentinesday #valentinesday #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c13" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c13" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c13" value="No publicar"> No publicar</label>
+<textarea name="c-c13" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i05" data-id="i05" data-titulo="Mié 27 ene · One orchid. Zero clichés.">
+<header><div class="num">24</div><div>
+<p class="meta">Mié 27 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>One orchid. Zero clichés.</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Pieza de producto para cerrar la venta: un solo tallo, envuelto para regalar.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i05" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i05-01.jpg" alt="Lámina 1 de One orchid. Zero clichés." loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i05-01.jpg" download="dsl-i05-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>One orchid. Zero clichés. 🌸 A single long spray, boxed and ready to give.
+
+Order yours for Valentine&#x27;s Day on WhatsApp +1 305 240 8717
+
+#valentinesgift #orchids #giftideas</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i05" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i05" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i05" value="No publicar"> No publicar</label>
+<textarea name="c-i05" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c14" data-id="c14" data-titulo="Jue 28 ene · Gift guide: which orchid for whom?">
+<header><div class="num">25</div><div>
+<p class="meta">Jue 28 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Gift guide: which orchid for whom?</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Guía de regalo por persona, para guardar y reenviar a la pareja (las «pistas» que recomienda la SAF).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c14" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c14-01.jpg" alt="Lámina 1 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c14" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c14-02.jpg" alt="Lámina 2 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c14" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c14-03.jpg" alt="Lámina 3 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c14" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c14-04.jpg" alt="Lámina 4 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c14" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c14-05.jpg" alt="Lámina 5 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c14" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c14-06.jpg" alt="Lámina 6 de Gift guide: which orchid for whom?" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c14.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Valentine&#x27;s gift guide: which orchid for whom? 🎁 Ruby red for your partner, soft pink for mom, a single stem for your best friend, white for a new love.
+
+Send this to someone as a hint. 😉 Order on WhatsApp +1 305 240 8717
+
+#valentinesgift #giftguide #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c14" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c14" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c14" value="No publicar"> No publicar</label>
+<textarea name="c-c14" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r8" data-id="r8" data-titulo="Vie 29 ene · Order your orchids in 3 steps (reel)">
+<header><div class="num">26</div><div>
+<p class="meta">Vie 29 ene · 12:00 p. m. (hora de Miami)</p>
+<h3>Order your orchids in 3 steps (reel)</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Reel</span><span class="tag">Público</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> La versión en video de «cómo pedir», para llegar a gente que no sigue la cuenta justo cuando empieza a comprar. Tomas reales de la finca. En el video se dice «February 11», no «Valentine&#x27;s».</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r8.jpg" width="270" height="480"><source src="video/dsl-r8.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>Order your orchids in 3 steps</li><li>1. Choose your color</li><li>2. Message us on WhatsApp</li><li>3. We confirm price and date before you pay</li><li>Order by Thursday, February 11</li><li>Delivered Friday 12 or Saturday 13</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r8.mp4" download="dsl-r8.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Order your Valentine&#x27;s orchids in 3 steps. 💌 Choose your color, message us on WhatsApp, and we confirm price and date before you pay.
+
+Order by Thursday, February 11 for delivery on Friday 12 or Saturday 13. WhatsApp +1 305 240 8717
+
+#valentinesgift #orchids #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r8" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r8" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r8" value="No publicar"> No publicar</label>
+<textarea name="c-r8" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-02-01"><h2>Semana del 1 feb al 7 feb</h2><p class="fase">Fase: Comprar · 5 publicaciones</p><article class="pieza" id="i06" data-id="i06" data-titulo="Lun 1 feb · 13 days to Valentine&#x27;s">
+<header><div class="num">27</div><div>
+<p class="meta">Lun 1 feb · 3:00 p. m. (hora de Miami)</p>
+<h3>13 days to Valentine&#x27;s</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Cuenta regresiva: la primera semana de febrero es cuando más gente compra (41,8 %, Prosper/NRF).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i06" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i06-01.jpg" alt="Lámina 1 de 13 days to Valentine&#x27;s" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i06-01.jpg" download="dsl-i06-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>13 days to Valentine&#x27;s Day. 💗 Order your orchids by Thursday, February 11 for delivery on Friday 12 or Saturday 13.
+
+WhatsApp +1 305 240 8717
+
+#valentinesday #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i06" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i06" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i06" value="No publicar"> No publicar</label>
+<textarea name="c-i06" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c15" data-id="c15" data-titulo="Mar 2 feb · The orchid lei: the gift no one expects">
+<header><div class="num">28</div><div>
+<p class="meta">Mar 2 feb · 1:00 p. m. (hora de Miami)</p>
+<h3>The orchid lei: the gift no one expects</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Producto diferente que pocos ofrecen en San Valentín. Fotos reales de los leis de DSL.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c15" data-i="0" aria-label="Ver lámina 1 de 5 en grande"><img src="mini/c15-01.jpg" alt="Lámina 1 de The orchid lei: the gift no one expects" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c15" data-i="1" aria-label="Ver lámina 2 de 5 en grande"><img src="mini/c15-02.jpg" alt="Lámina 2 de The orchid lei: the gift no one expects" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c15" data-i="2" aria-label="Ver lámina 3 de 5 en grande"><img src="mini/c15-03.jpg" alt="Lámina 3 de The orchid lei: the gift no one expects" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c15" data-i="3" aria-label="Ver lámina 4 de 5 en grande"><img src="mini/c15-04.jpg" alt="Lámina 4 de The orchid lei: the gift no one expects" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c15" data-i="4" aria-label="Ver lámina 5 de 5 en grande"><img src="mini/c15-05.jpg" alt="Lámina 5 de The orchid lei: the gift no one expects" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c15.zip" download>Descargar las 5 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>The orchid lei: the Valentine&#x27;s gift no one expects. 🌺 Strung from fresh Dendrobium blooms, in classic purple or mixed colors.
+
+Order yours on WhatsApp +1 305 240 8717
+
+#orchidlei #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c15" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c15" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c15" value="No publicar"> No publicar</label>
+<textarea name="c-c15" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c16" data-id="c16" data-titulo="Mié 3 feb · Valentine&#x27;s dinner at home, with orchids">
+<header><div class="num">29</div><div>
+<p class="meta">Mié 3 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>Valentine&#x27;s dinner at home, with orchids</h3>
+<div class="tags"><span class="tag et-mofu">MOFU · Considerar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Con el Super Bowl el mismo domingo, muchas parejas celebrarán en casa. Ideas fáciles con flores sueltas.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c16" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c16-01.jpg" alt="Lámina 1 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c16" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c16-02.jpg" alt="Lámina 2 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c16" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c16-03.jpg" alt="Lámina 3 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c16" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c16-04.jpg" alt="Lámina 4 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c16" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c16-05.jpg" alt="Lámina 5 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c16" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c16-06.jpg" alt="Lámina 6 de Valentine&#x27;s dinner at home, with orchids" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c16.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Valentine&#x27;s dinner at home, with orchids. 🕯️ With Super Bowl Sunday on February 14, many couples will celebrate at home. Here are 4 easy ideas with loose blooms.
+
+Save this, and order your blooms on WhatsApp +1 305 240 8717
+
+#valentinesdinner #tablescape #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c16" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c16" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c16" value="No publicar"> No publicar</label>
+<textarea name="c-c16" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="r7" data-id="r7" data-titulo="Jue 4 feb · February 14 is a Sunday: order by Thursday (reel)">
+<header><div class="num">30</div><div>
+<p class="meta">Jue 4 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>February 14 is a Sunday: order by Thursday (reel)</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Reel</span><span class="tag">Público</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Reel de urgencia con fechas claras: el 14 cae domingo y coincide con el Super Bowl. En el video se dice «love and friendship» y «February 14», como usted pidió para los videos.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="reel"><video controls preload="none" playsinline poster="mini/r7.jpg" width="270" height="480"><source src="video/dsl-r7.mp4" type="video/mp4"></video></div><details class="guion"><summary>Textos en pantalla del reel</summary><ol><li>February 14 is a Sunday</li><li>and it&#x27;s Super Bowl Sunday</li><li>Don&#x27;t leave your orchids for the last minute</li><li>Order by Thursday, February 11</li><li>Delivered Friday 12 or Saturday 13</li><li>Message us on WhatsApp</li></ol></details></div>
+<div class="acciones"><a class="btn-sec" href="video/dsl-r7.mp4" download="dsl-r7.mp4">Descargar el video (MP4)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>February 14 is a Sunday, and it&#x27;s Super Bowl Sunday. 🏈💗 Don&#x27;t leave your orchids for the last minute.
+
+Order by Thursday, February 11 for delivery on Friday 12 or Saturday 13. WhatsApp +1 305 240 8717
+
+#valentinesday #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-r7" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-r7" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-r7" value="No publicar"> No publicar</label>
+<textarea name="c-r7" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i07" data-id="i07" data-titulo="Vie 5 feb · Office surprise: deliver on Friday, Feb 12">
+<header><div class="num">31</div><div>
+<p class="meta">Vie 5 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>Office surprise: deliver on Friday, Feb 12</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> El viernes 12 es el último día laboral antes de la fecha: la entrega en la oficina («Be a Hero», táctica de la SAF).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i07" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i07-01.jpg" alt="Lámina 1 de Office surprise: deliver on Friday, Feb 12" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i07-01.jpg" download="dsl-i07-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Be the hero of the office. 💐 Valentine&#x27;s Day is on Sunday, so Friday, February 12 is the day to surprise them at work.
+
+Order by Thursday, February 11 on WhatsApp +1 305 240 8717
+
+#valentinesday #officegift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i07" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i07" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i07" value="No publicar"> No publicar</label>
+<textarea name="c-i07" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section><section class="semana" id="s-2027-02-08"><h2>Semana del 8 feb al 14 feb</h2><p class="fase">Fase: Comprar · 6 publicaciones</p><article class="pieza" id="i08" data-id="i08" data-titulo="Lun 8 feb · 3 days left to order">
+<header><div class="num">32</div><div>
+<p class="meta">Lun 8 feb · 3:00 p. m. (hora de Miami)</p>
+<h3>3 days left to order</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Cuenta regresiva de la última semana: el 18,9 % compra en la semana de San Valentín (Prosper/NRF).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i08" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i08-01.jpg" alt="Lámina 1 de 3 days left to order" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i08-01.jpg" download="dsl-i08-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>3 days left to order your Valentine&#x27;s orchids. ⏳ Order by Thursday, February 11 for delivery on Friday 12 or Saturday 13.
+
+WhatsApp +1 305 240 8717
+
+#valentinesday #valentinesgift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i08" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i08" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i08" value="No publicar"> No publicar</label>
+<textarea name="c-i08" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="c17" data-id="c17" data-titulo="Mar 9 feb · Make your Valentine&#x27;s orchids last 2 weeks">
+<header><div class="num">33</div><div>
+<p class="meta">Mar 9 feb · 1:00 p. m. (hora de Miami)</p>
+<h3>Make your Valentine&#x27;s orchids last 2 weeks</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Carrusel</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Tarjeta de cuidado para quien regala y quien recibe: la gente la guarda y la reenvía. Datos de Floralife.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li></ul></div>
+<div class="medio"><div class="tira"><button class="mini" type="button" data-g="c17" data-i="0" aria-label="Ver lámina 1 de 6 en grande"><img src="mini/c17-01.jpg" alt="Lámina 1 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c17" data-i="1" aria-label="Ver lámina 2 de 6 en grande"><img src="mini/c17-02.jpg" alt="Lámina 2 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c17" data-i="2" aria-label="Ver lámina 3 de 6 en grande"><img src="mini/c17-03.jpg" alt="Lámina 3 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c17" data-i="3" aria-label="Ver lámina 4 de 6 en grande"><img src="mini/c17-04.jpg" alt="Lámina 4 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c17" data-i="4" aria-label="Ver lámina 5 de 6 en grande"><img src="mini/c17-05.jpg" alt="Lámina 5 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button><button class="mini" type="button" data-g="c17" data-i="5" aria-label="Ver lámina 6 de 6 en grande"><img src="mini/c17-06.jpg" alt="Lámina 6 de Make your Valentine&#x27;s orchids last 2 weeks" loading="lazy" width="540" height="675"></button></div><p class="desl">Toque una lámina para verla en grande. Deslice para ver todas.</p></div>
+<div class="acciones"><a class="btn-sec" href="zip/dsl-c17.zip" download>Descargar las 6 láminas (.zip)</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>How to make your Valentine&#x27;s orchids last more than two weeks. 🌸 Fresh cut, clean water, a cool spot, and away from ripe fruit.
+
+Save this card and send it to whoever receives your orchids.
+
+Source: Floralife care guide for Dendrobium.
+
+#orchids #flowercare #valentinesday</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-c17" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-c17" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-c17" value="No publicar"> No publicar</label>
+<textarea name="c-c17" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i09" data-id="i09" data-titulo="Mié 10 feb · Galentine&#x27;s is Saturday: send orchids to your friends">
+<header><div class="num">34</div><div>
+<p class="meta">Mié 10 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>Galentine&#x27;s is Saturday: send orchids to your friends</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Recordatorio de amistad para el sábado 13 (Galentine&#x27;s).</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i09" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i09-01.jpg" alt="Lámina 1 de Galentine&#x27;s is Saturday: send orchids to your friends" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i09-01.jpg" download="dsl-i09-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Galentine&#x27;s Day is Saturday, February 13. 💗 Surprise your friends with orchids.
+
+Order by tomorrow, Thursday, February 11, on WhatsApp +1 305 240 8717
+
+#galentinesday #valentinesday #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i09" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i09" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i09" value="No publicar"> No publicar</label>
+<textarea name="c-i09" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i10" data-id="i10" data-titulo="Jue 11 feb · Today is the last day to order">
+<header><div class="num">35</div><div>
+<p class="meta">Jue 11 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>Today is the last day to order</h3>
+<div class="tags"><span class="tag et-bofu">BOFU · Comprar</span><span class="tag">Imagen</span><span class="tag">Público</span><span class="tag ia">Incluye escenas hechas con IA · se publica con la etiqueta de IA</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Último llamado del público, con la fecha propuesta de corte.</p>
+<div class="conf"><b>Confirmar antes de publicar</b><ul><li>Venta al público (regalos) y zonas de entrega</li><li>Fechas para el público: pedir hasta el jueves 11 de febrero, entrega viernes 12 o sábado 13 (propuestas)</li></ul></div>
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i10" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i10-01.jpg" alt="Lámina 1 de Today is the last day to order" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i10-01.jpg" download="dsl-i10-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Today is the last day to order your Valentine&#x27;s orchids. ⏳ Deliveries on Friday 12 and Saturday 13.
+
+Message us now on WhatsApp +1 305 240 8717
+
+#valentinesday #lastminutegift #orchids</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i10" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i10" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i10" value="No publicar"> No publicar</label>
+<textarea name="c-i10" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i11" data-id="i11" data-titulo="Vie 12 feb · Valentine&#x27;s deliveries are on their way">
+<header><div class="num">36</div><div>
+<p class="meta">Vie 12 feb · 12:00 p. m. (hora de Miami)</p>
+<h3>Valentine&#x27;s deliveries are on their way</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Imagen</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Prueba real: las cajas listas. Recuerda que el domingo es San Valentín y Super Bowl.</p>
+
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i11" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i11-01.jpg" alt="Lámina 1 de Valentine&#x27;s deliveries are on their way" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i11-01.jpg" download="dsl-i11-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Valentine&#x27;s deliveries are on their way. 📦💗 Thank you to every florist, designer and customer who chose orchids this year.
+
+Reminder: Sunday is Valentine&#x27;s Day, and Super Bowl Sunday. Don&#x27;t forget the flowers!
+
+#valentinesday #orchids #cutflowers</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i11" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i11" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i11" value="No publicar"> No publicar</label>
+<textarea name="c-i11" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article><article class="pieza" id="i12" data-id="i12" data-titulo="Dom 14 feb · Happy Valentine&#x27;s Day from the DSL family">
+<header><div class="num">37</div><div>
+<p class="meta">Dom 14 feb · 11:00 a. m. (hora de Miami)</p>
+<h3>Happy Valentine&#x27;s Day from the DSL family</h3>
+<div class="tags"><span class="tag et-tofu">TOFU · Atraer</span><span class="tag">Imagen</span><span class="tag">Todos</span><span class="tag real">Solo fotos y videos reales</span></div></div></header>
+<p class="porque"><b>Por qué:</b> Saludo del día. Cierra la temporada con calidez; después sigue el Día de la Madre (9 de mayo).</p>
+
+<div class="medio"><div class="tira una"><button class="mini" type="button" data-g="i12" data-i="0" aria-label="Ver lámina 1 de 1 en grande"><img src="mini/i12-01.jpg" alt="Lámina 1 de Happy Valentine&#x27;s Day from the DSL family" loading="lazy" width="540" height="675"></button></div></div>
+<div class="acciones"><a class="btn-sec" href="img/i12-01.jpg" download="dsl-i12-01.jpg">Descargar la imagen</a></div>
+<details class="texto"><summary>Texto para publicar (en inglés)</summary><pre>Happy Valentine&#x27;s Day from the DSL International Orchids family. 💗 Thank you for choosing orchids for every kind of love.
+
+#valentinesday #orchids #familybusiness</pre>
+<button class="sec copiar-texto" type="button">Copiar el texto</button></details>
+<fieldset class="voto"><legend>¿Qué le parece?</legend>
+<label><input type="radio" name="v-i12" value="Aprobado"> Aprobado</label>
+<label><input type="radio" name="v-i12" value="Con cambios"> Con cambios</label>
+<label><input type="radio" name="v-i12" value="No publicar"> No publicar</label>
+<textarea name="c-i12" rows="2" placeholder="Si quiere cambios, escríbalos aquí"></textarea></fieldset>
+</article></section>
+</section>
+
+<section id="historias">
+  <h2>Historias</h2>
+  <p>Las historias no traen gente nueva, pero mantienen cerca a quienes ya nos siguen y ayudan a que escriban. Proponemos 2 o 3 al día, de lunes a viernes, con encuestas y la cuenta regresiva.</p>
+  <div class="tabla"><table><thead><tr><th>Fechas</th><th>Qué publicamos en historias</th></tr></thead><tbody><tr><td>21 dic al 3 ene</td><td>Compartir cada publicación del día. Encuesta: «¿Rosas u orquídeas?». Video corto del empaque en la finca. Saludos de Navidad y Año Nuevo.</td></tr><tr><td>4 al 24 ene</td><td>Para floristerías: «Preventa abierta», luego cuenta regresiva al 15 y al 22 de enero con el sticker de cuenta regresiva. Caja de preguntas: «¿Qué colores necesita para febrero?». Variedad del día.</td></tr><tr><td>25 ene al 7 feb</td><td>Sticker de cuenta regresiva al 14 de febrero (la gente puede activar el recordatorio). Encuesta: «¿Para quién es tu orquídea?». Botón de enlace a WhatsApp en las historias de venta.</td></tr><tr><td>8 al 14 feb</td><td>2 o 3 historias al día: «Quedan X días», «Último día para pedir: jueves 11», fotos reales de pedidos listos y de cajas saliendo, y el saludo del 14.</td></tr></tbody></table></div>
+</section>
+
+<section id="preguntas">
+  <h2>Preguntas para usted</h2>
+  <ol class="preg"><li><p>¿Venderán orquídeas como regalo al público (al detal) o solo a floristerías y negocios? ¿En qué zonas entregan (Miami, Florida, Puerto Rico)?</p><textarea name="q-0" rows="2" placeholder="Su respuesta"></textarea></li><li><p>Fechas para floristerías: ¿abrimos la preventa el lunes 4 de enero, precio fijo hasta el viernes 15, corte el viernes 22 y entrega el 8 y 9 de febrero?</p><textarea name="q-1" rows="2" placeholder="Su respuesta"></textarea></li><li><p>Fechas para el público: ¿pedidos hasta el jueves 11 de febrero y entregas el viernes 12 o el sábado 13?</p><textarea name="q-2" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Los reels con su voz hecha con IA le gustan, o prefiere grabar usted los dos textos con el celular?</p><textarea name="q-3" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Tienen todas las variedades de las fotos para febrero? (Ruby Red, Red Sonia, Pompadour, Calypso Pink, Sweet Princess, Queen Pink, Lucy Pink, Big White, Sky White, Galaxy Dyed Blue, flores sueltas y leis)</p><textarea name="q-4" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Podemos usar «Grades from LL to S» (grados de tamaño) en la pieza para floristerías?</p><textarea name="q-5" rows="2" placeholder="Su respuesta"></textarea></li><li><p>¿Alguna floristería o cliente que nos permita publicar una foto de su trabajo con nuestras orquídeas? Es la mejor prueba para quien todavía no nos conoce.</p><textarea name="q-6" rows="2" placeholder="Su respuesta"></textarea></li></ol>
+</section>
+
+<section id="fuentes">
+  <h2>Fuentes</h2>
+  <ol class="fuentes"><li><a href="https://buffer.com/library/how-often-to-post-on-instagram/" target="_blank" rel="noopener">Buffer: con qué frecuencia publicar en Instagram (13-ago-2025)</a></li><li><a href="https://blog.hootsuite.com/how-often-to-post-on-social-media/" target="_blank" rel="noopener">Hootsuite: frecuencia de publicación (18-abr-2025)</a></li><li><a href="https://www.socialinsider.io/instagram-benchmarks" target="_blank" rel="noopener">Socialinsider: Instagram benchmarks 2026 (20-feb-2026)</a></li><li><a href="https://metricool.com/press-release-instagram-study-2026/" target="_blank" rel="noopener">Metricool: estudio de Instagram 2026 (16-jun-2026)</a></li><li><a href="https://buffer.com/resources/state-of-social-media-engagement/" target="_blank" rel="noopener">Buffer: interacción en redes 2026 (5-mar-2026)</a></li><li><a href="https://sproutsocial.com/insights/best-times-to-post-on-social-media/" target="_blank" rel="noopener">Sprout Social: mejores horas para publicar (31-mar-2026)</a></li><li><a href="https://buffer.com/library/best-time-to-post-on-instagram" target="_blank" rel="noopener">Buffer: mejor hora para publicar en Instagram (23-sep-2026)</a></li><li><a href="https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/" target="_blank" rel="noopener">Social Media Today: lo que pesa en el algoritmo, según Mosseri (22-ene-2025)</a></li><li><a href="https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/" target="_blank" rel="noopener">Social Media Today: límite de 5 hashtags (18-dic-2025)</a></li><li><a href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content" target="_blank" rel="noopener">Instagram: etiqueta de contenido hecho con IA (2-dic-2026)</a></li><li><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener">TechCrunch: Instagram y el contenido de IA sin etiqueta (2-dic-2026)</a></li><li><a href="https://nrf.com/media-center/press-releases/valentine-s-day-spending-expected-to-reach-new-records" target="_blank" rel="noopener">NRF: gasto de San Valentín 2026 (27-ene-2026)</a></li><li><a href="https://spiegel.medill.northwestern.edu/valentines-day-consumer-behavior/" target="_blank" rel="noopener">Prosper/NRF: cuándo planean sus compras (ene-2026)</a></li><li><a href="https://www.klaviyo.com/newsroom/valentines-day-data" target="_blank" rel="noopener">Klaviyo: datos de San Valentín</a></li><li><a href="https://safnow.org/?p=32748" target="_blank" rel="noopener">SAF: tácticas para pedidos tempranos de San Valentín</a></li><li><a href="https://www.nfl.com/news/super-bowl-lxi-event-info-overview" target="_blank" rel="noopener">NFL: Super Bowl LXI, 14 de febrero de 2027</a></li><li><a href="https://www.wlrn.org/business/2026-02-09/valentine-flower-imports-increase-at-miami-airport-despite-tariffs-and-higher-costs-officials-say" target="_blank" rel="noopener">WLRN: el 90 % de las flores de San Valentín entra por Miami (9-feb-2026)</a></li><li><a href="https://floralife.com/flowers/orchid-dendrobium/" target="_blank" rel="noopener">Floralife: Dendrobium, más de 14 días en florero</a></li><li><a href="https://aboutflowers.com/flower-care/" target="_blank" rel="noopener">Society of American Florists (aboutflowers.com): cómo cuidar las flores cortadas</a></li><li><a href="https://oec.world/en/profile/hs/orchids" target="_blank" rel="noopener">OEC: comercio mundial de orquídeas cortadas (Tailandia, primer exportador neto)</a></li><li><a href="https://www.askattest.com/customers/bloom-and-wild" target="_blank" rel="noopener">Attest: el San Valentín sin rosas rojas de Bloom &amp; Wild (12-ago-2021)</a></li><li><a href="https://ads.tiktok.com/business/en/blog/2025-valentine&#x27;s-day-tiktok-smb" target="_blank" rel="noopener">TikTok: guía de San Valentín para pequeñas empresas (20-dic-2024)</a></li><li><a href="https://ads.tiktok.com/help/article/creative-best-practices?lang=en" target="_blank" rel="noopener">TikTok: buenas prácticas para videos (jun-2025)</a></li><li><a href="https://www.dailydot.com/news/1800-flowers-false-advertising/" target="_blank" rel="noopener">Daily Dot: la queja «la foto no se parece a lo que llegó» (14-may-2024)</a></li></ol>
+</section>
+</main>
+
+<div class="enviar"><div class="ancho">
+  <button id="copiar" type="button">Copiar mis respuestas</button>
+  <button class="sec" id="todo" type="button">Aprobar todas</button>
+  <span id="estado" role="status">Sus respuestas se guardan en este teléfono o computador.</span>
+  <textarea id="salida" rows="6" hidden readonly></textarea>
+</div></div>
+<footer class="ancho">DSL International Orchids · Propuesta de redes para la temporada de Valentine's 2027. Página privada, sin indexar.</footer>
+
+<div id="visor" hidden role="dialog" aria-modal="true" aria-label="Lámina en grande">
+  <button class="cerrar" type="button" aria-label="Cerrar">✕</button>
+  <img alt="">
+  <div class="barra">
+    <button class="ant" type="button" aria-label="Lámina anterior">←</button>
+    <span class="cont">1 / 1</span>
+    <button class="sig" type="button" aria-label="Lámina siguiente">→</button>
+    <a class="bajar" href="#" download>Descargar esta imagen</a>
+  </div>
+</div>
+
+<script>
+var GALERIAS = {"c01": ["img/c01-01.jpg", "img/c01-02.jpg", "img/c01-03.jpg", "img/c01-04.jpg", "img/c01-05.jpg", "img/c01-06.jpg", "img/c01-07.jpg"], "c02": ["img/c02-01.jpg", "img/c02-02.jpg", "img/c02-03.jpg", "img/c02-04.jpg", "img/c02-05.jpg", "img/c02-06.jpg"], "i01": ["img/i01-01.jpg"], "c03": ["img/c03-01.jpg", "img/c03-02.jpg", "img/c03-03.jpg", "img/c03-04.jpg", "img/c03-05.jpg", "img/c03-06.jpg", "img/c03-07.jpg"], "c04": ["img/c04-01.jpg", "img/c04-02.jpg", "img/c04-03.jpg", "img/c04-04.jpg", "img/c04-05.jpg", "img/c04-06.jpg"], "i02": ["img/i02-01.jpg"], "c05": ["img/c05-01.jpg", "img/c05-02.jpg", "img/c05-03.jpg", "img/c05-04.jpg", "img/c05-05.jpg", "img/c05-06.jpg"], "c06": ["img/c06-01.jpg", "img/c06-02.jpg", "img/c06-03.jpg", "img/c06-04.jpg", "img/c06-05.jpg", "img/c06-06.jpg", "img/c06-07.jpg"], "c07": ["img/c07-01.jpg", "img/c07-02.jpg", "img/c07-03.jpg", "img/c07-04.jpg", "img/c07-05.jpg", "img/c07-06.jpg"], "i03": ["img/i03-01.jpg"], "c08": ["img/c08-01.jpg", "img/c08-02.jpg", "img/c08-03.jpg", "img/c08-04.jpg", "img/c08-05.jpg", "img/c08-06.jpg"], "c09": ["img/c09-01.jpg", "img/c09-02.jpg", "img/c09-03.jpg", "img/c09-04.jpg", "img/c09-05.jpg", "img/c09-06.jpg"], "c10": ["img/c10-01.jpg", "img/c10-02.jpg", "img/c10-03.jpg", "img/c10-04.jpg", "img/c10-05.jpg", "img/c10-06.jpg"], "i04": ["img/i04-01.jpg"], "c11": ["img/c11-01.jpg", "img/c11-02.jpg", "img/c11-03.jpg", "img/c11-04.jpg", "img/c11-05.jpg"], "c12": ["img/c12-01.jpg", "img/c12-02.jpg", "img/c12-03.jpg", "img/c12-04.jpg", "img/c12-05.jpg", "img/c12-06.jpg"], "c13": ["img/c13-01.jpg", "img/c13-02.jpg", "img/c13-03.jpg", "img/c13-04.jpg", "img/c13-05.jpg", "img/c13-06.jpg"], "i05": ["img/i05-01.jpg"], "c14": ["img/c14-01.jpg", "img/c14-02.jpg", "img/c14-03.jpg", "img/c14-04.jpg", "img/c14-05.jpg", "img/c14-06.jpg"], "i06": ["img/i06-01.jpg"], "c15": ["img/c15-01.jpg", "img/c15-02.jpg", "img/c15-03.jpg", "img/c15-04.jpg", "img/c15-05.jpg"], "c16": ["img/c16-01.jpg", "img/c16-02.jpg", "img/c16-03.jpg", "img/c16-04.jpg", "img/c16-05.jpg", "img/c16-06.jpg"], "i07": ["img/i07-01.jpg"], "i08": ["img/i08-01.jpg"], "c17": ["img/c17-01.jpg", "img/c17-02.jpg", "img/c17-03.jpg", "img/c17-04.jpg", "img/c17-05.jpg", "img/c17-06.jpg"], "i09": ["img/i09-01.jpg"], "i10": ["img/i10-01.jpg"], "i11": ["img/i11-01.jpg"], "i12": ["img/i12-01.jpg"]};
+(function () {
+  // ---- visor ----
+  var v = document.getElementById("visor"), im = v.querySelector("img"), cont = v.querySelector(".cont"), bajar = v.querySelector(".bajar");
+  var g = null, i = 0, origen = null;
+  function mostrar() {
+    var lista = GALERIAS[g]; i = (i + lista.length) % lista.length;
+    im.src = lista[i]; im.alt = "Lámina " + (i + 1) + " de " + lista.length;
+    cont.textContent = (i + 1) + " / " + lista.length;
+    bajar.href = lista[i]; bajar.setAttribute("download", "dsl-" + lista[i].split("/").pop());
+    var una = lista.length < 2; v.querySelector(".ant").hidden = una; v.querySelector(".sig").hidden = una;
+  }
+  function abrir(grupo, k, btn) { g = grupo; i = k; origen = btn; mostrar(); v.hidden = false; document.body.style.overflow = "hidden"; v.querySelector(".cerrar").focus(); }
+  function cerrar() { v.hidden = true; document.body.style.overflow = ""; if (origen) origen.focus(); }
+  document.querySelectorAll(".tira .mini").forEach(function (b) {
+    b.addEventListener("click", function () { abrir(b.dataset.g, +b.dataset.i, b); });
+  });
+  v.querySelector(".cerrar").addEventListener("click", cerrar);
+  v.querySelector(".ant").addEventListener("click", function () { i--; mostrar(); });
+  v.querySelector(".sig").addEventListener("click", function () { i++; mostrar(); });
+  v.addEventListener("click", function (ev) { if (ev.target === v) cerrar(); });
+  document.addEventListener("keydown", function (ev) {
+    if (v.hidden) return;
+    if (ev.key === "Escape") cerrar();
+    else if (ev.key === "ArrowLeft") { i--; mostrar(); }
+    else if (ev.key === "ArrowRight") { i++; mostrar(); }
+  });
+  var x0 = null;
+  v.addEventListener("touchstart", function (ev) { x0 = ev.touches[0].clientX; }, { passive: true });
+  v.addEventListener("touchend", function (ev) {
+    if (x0 === null) return; var dx = ev.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 45) { i += dx < 0 ? 1 : -1; mostrar(); }
+  });
+
+  // ---- copiar el texto de cada publicación ----
+  function copiar(texto, ok, falla) {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(ok, falla); else falla();
+  }
+  document.querySelectorAll(".copiar-texto").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var pre = b.parentNode.querySelector("pre");
+      copiar(pre.textContent, function () { b.textContent = "Copiado"; setTimeout(function () { b.textContent = "Copiar el texto"; }, 1800); },
+        function () { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selecciónelo y cópielo"; });
+    });
+  });
+
+  // ---- respuestas ----
+  var CLAVE = "dsl-redes-temporada-2027", datos = {};
+  try { datos = JSON.parse(localStorage.getItem(CLAVE) || "{}"); } catch (e) {}
+  var campos = document.querySelectorAll("input[type=radio], textarea[name]");
+  campos.forEach(function (c) {
+    if (c.type === "radio") { if (datos[c.name] === c.value) c.checked = true; }
+    else if (datos[c.name]) c.value = datos[c.name];
+    c.addEventListener("change", guardar); c.addEventListener("input", guardar);
+  });
+  function guardar() {
+    campos.forEach(function (c) { if (c.type === "radio") { if (c.checked) datos[c.name] = c.value; } else datos[c.name] = c.value; });
+    try { localStorage.setItem(CLAVE, JSON.stringify(datos)); } catch (e) {}
+  }
+  document.getElementById("todo").addEventListener("click", function () {
+    document.querySelectorAll("input[value=Aprobado]").forEach(function (r) { r.checked = true; });
+    guardar(); document.getElementById("estado").textContent = "Marcamos todas como aprobadas. Puede cambiar las que quiera.";
+  });
+  document.getElementById("copiar").addEventListener("click", function () {
+    guardar();
+    var t = ["Respuestas de Daniel · redes, temporada de Valentine's 2027", ""];
+    document.querySelectorAll(".pieza").forEach(function (p) {
+      var id = p.dataset.id, r = datos["v-" + id] || "Sin responder", c = (datos["c-" + id] || "").trim();
+      t.push(p.dataset.titulo + ": " + r + (c ? " (" + c + ")" : ""));
+    });
+    var q = document.querySelectorAll("ol.preg li"); if (q.length) t.push("", "Preguntas:");
+    q.forEach(function (li, k) { var r = (datos["q-" + k] || "").trim(); if (r) t.push((k + 1) + ". " + r); });
+    var texto = t.join("\n"), salida = document.getElementById("salida");
+    salida.value = texto; salida.hidden = false;
+    copiar(texto, function () { document.getElementById("estado").textContent = "Copiado. Péguelo en WhatsApp."; },
+      function () { salida.focus(); salida.select(); document.getElementById("estado").textContent = "Seleccione el texto de abajo y cópielo."; });
+  });
+})();
+</script>
+</body>
+</html>
